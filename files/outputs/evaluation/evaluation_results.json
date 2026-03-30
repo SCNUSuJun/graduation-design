@@ -1,0 +1,122 @@
+{
+  "preprocessing_sanity": {
+    "interp_ratio": 0.02026343041318083,
+    "unit_circle_error": 2.8602632110780703e-08,
+    "static_ratio_proxy": 0.036771562917002454,
+    "collision_ratio": 0.0,
+    "interp_flag_format_ok": true,
+    "min_seg_points": 20,
+    "n_short_segs": 0
+  },
+  "clustering_sanity": {
+    "coarse_noise_ratio": 0.19193837712356232,
+    "total_fine_clusters": 12,
+    "traj_order_C0_ok": true,
+    "traj_order_C1_ok": true,
+    "traj_order_C2_ok": true,
+    "traj_order_C3_ok": true,
+    "traj_order_C4_ok": true,
+    "traj_order_C5_ok": true,
+    "traj_order_C6_ok": true
+  },
+  "cv_baseline": {
+    "ade": 0.5782748741973551,
+    "fde": 1.137528229575935
+  },
+  "nn_history_baseline": {
+    "ade": null,
+    "fde": null,
+    "skipped": true
+  },
+  "global_gru_baseline": {
+    "ade": 0.26291677679446596,
+    "fde": 0.5623218462347171
+  },
+  "routing_diagnostics": {
+    "test_windows": {
+      "n_windows": 371955,
+      "route_counts": {
+        "C5_F0": 72321,
+        "cv_fallback": 63613,
+        "C2_F0": 59376,
+        "C1_global": 58787,
+        "C3_F0": 38834,
+        "C0_F0": 28089,
+        "C4_F0": 23497,
+        "C4_F1": 17122,
+        "C5_F1": 7002,
+        "C1_F0": 2788,
+        "C6_F0": 526
+      },
+      "cv_fallback_ratio": 0.17102337648371443
+    },
+    "val_windows": {
+      "n_windows": 168570,
+      "route_counts": {
+        "C5_F0": 35823,
+        "C1_global": 32327,
+        "cv_fallback": 26328,
+        "C2_F0": 24853,
+        "C0_F0": 15461,
+        "C3_F0": 14520,
+        "C4_F1": 8909,
+        "C4_F0": 4946,
+        "C5_F1": 3559,
+        "C1_F0": 1184,
+        "C6_F0": 660
+      },
+      "cv_fallback_ratio": 0.15618437444385122,
+      "oracle_first_window": {
+        "n_compared": 3534,
+        "n_match": 3534,
+        "match_rate": 1.0
+      }
+    }
+  },
+  "expert_gru": {
+    "ade": 0.6870282001980463,
+    "fde": 1.393968893393636,
+    "per_cluster_ade": {
+      "C4_F0": 0.4024568420710088,
+      "C3_F0": 0.5119933549148914,
+      "C2_F0": 1.1156103062660327,
+      "C5_F0": 0.7484137084345718,
+      "C0_F0": 0.9845083657745773,
+      "C6_F0": 0.32656473424934424,
+      "C1_F0": 0.48295578370679193,
+      "C1_global": 0.49817224648425135,
+      "C4_F1": 0.549307378794315,
+      "C5_F1": 0.7017893423151135
+    },
+    "routing_eval_stats": {
+      "n_windows_evaluated": 371955,
+      "global_gru_substituted_windows": 63613,
+      "expert_gru_global_fallback": {
+        "ade": 0.6426916510664764,
+        "fde": 1.3214951215099002
+      }
+    },
+    "with_global_fallback": {
+      "ade": 0.6426916510664764,
+      "fde": 1.3214951215099002
+    }
+  },
+  "training_sanity": {
+    "expert_gru_cv_ratio": 1.1880651068432477,
+    "gru_cv_ratio": 1.1880651068432477,
+    "global_gru_cv_ratio": 0.4546570991163919,
+    "performance_ok": true
+  },
+  "postprocessing_validation": {
+    "n_evaluated": 138,
+    "confidence_counts": {
+      "high": 46,
+      "medium": 8,
+      "low": 84,
+      "no_medoid": 62
+    },
+    "mean_r_valid": 0.3920289855072464,
+    "high_confidence_ratio": 0.3333333333333333,
+    "low_confidence_ratio": 0.6086956521739131
+  }
+}

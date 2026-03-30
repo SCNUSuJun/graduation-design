@@ -1,0 +1,10 @@
+{
+  "noise_threshold_mean": 2825.299023531123,
+  "noise_threshold_2sigma": 11148.358680373376,
+  "n_trajs_used": 9477,
+  "dist_stats": {
+    "min": 0.0,
+    "max": 25614.402151830403,
+    "median": 787.8581280200137
+  }
+}

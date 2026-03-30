@@ -1,0 +1,64 @@
+{
+  "stats": {
+    "raw_rows": 4268,
+    "raw_mmsi": 140,
+    "after_step1_rows": 548,
+    "after_step1_mmsi": 18,
+    "special_code_before_replace": {
+      "SOG_102_3": 0,
+      "Heading_511": 0,
+      "Status_15": 32
+    },
+    "nan_after_special": {
+      "SOG_nan": 0,
+      "Heading_nan": 0,
+      "Status_nan": 32
+    },
+    "after_step5_rows": 412,
+    "after_step5_traj": 14,
+    "after_step8_rows": 0,
+    "after_step8_traj": 0,
+    "dt_seconds_quantiles": {
+      "p01": null,
+      "p50": null,
+      "p99": null
+    },
+    "interp_rate": 0.0,
+    "unit_circle_err_mean": null,
+    "unit_circle_err_p99": null,
+    "delta_x_m_q": {
+      "0.01": NaN,
+      "0.5": NaN,
+      "0.99": NaN
+    },
+    "delta_y_m_q": {
+      "0.01": NaN,
+      "0.5": NaN,
+      "0.99": NaN
+    },
+    "SOG_ms_q": {
+      "0.01": NaN,
+      "0.5": NaN,
+      "0.99": NaN
+    },
+    "sin_COG_q": {
+      "0.01": NaN,
+      "0.5": NaN,
+      "0.99": NaN
+    },
+    "cos_COG_q": {
+      "0.01": NaN,
+      "0.5": NaN,
+      "0.99": NaN
+    },
+    "nonfinite_counts": {
+      "delta_x_m": 0,
+      "delta_y_m": 0,
+      "SOG_ms": 0,
+      "sin_COG": 0,
+      "cos_COG": 0
+    }
+  },
+  "sample_traj_ids": [],
+  "samples": {}
+}

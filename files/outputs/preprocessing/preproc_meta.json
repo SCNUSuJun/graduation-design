@@ -1,0 +1,31 @@
+{
+  "n_train": 9477,
+  "n_val": 3534,
+  "n_test": 8523,
+  "n_train_rows": 605447,
+  "n_val_rows": 235717,
+  "n_test_rows": 533924,
+  "columns": [
+    "MMSI",
+    "BaseDateTime",
+    "LAT",
+    "LON",
+    "SOG",
+    "COG",
+    "Heading",
+    "Status",
+    "VesselType",
+    "TransceiverClass",
+    "x_m",
+    "y_m",
+    "mmsi_collision",
+    "soft_break",
+    "traj_id",
+    "sin_COG",
+    "cos_COG",
+    "interp_flag",
+    "delta_x_m",
+    "delta_y_m",
+    "SOG_ms"
+  ]
+}

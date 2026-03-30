@@ -1,0 +1,2486 @@
+14:26:43 [INFO] run_pipeline — 
+══════════════════════════════════════════════════════════════════════
+14:26:43 [INFO] run_pipeline —   AIS 轨迹预测管线启动  [mode=full]
+14:26:43 [INFO] run_pipeline — ══════════════════════════════════════════════════════════════════════
+
+14:26:43 [INFO] run_pipeline — [目录] 输出根目录: /Volumes/毕设实验/test3/files/outputs
+14:26:43 [INFO] run_pipeline — 
+════════════════════════════════════════════════════════════
+14:26:43 [INFO] run_pipeline —   第一章：数据预处理（步骤 1–9）
+14:26:43 [INFO] run_pipeline — ════════════════════════════════════════════════════════════
+14:26:43 [INFO] PreprocessingPipeline — ======================================================================
+14:26:43 [INFO] PreprocessingPipeline — AIS 港口船舶轨迹预测 — 第一章：数据预处理管线
+14:26:43 [INFO] PreprocessingPipeline — ======================================================================
+14:26:43 [INFO] PreprocessingPipeline — 
+【步骤 1】基础数据读取与过滤
+14:26:43 [INFO] PreprocessingPipeline — 在 /Volumes/毕设实验/test3/datasets 下未找到原生 Parquet 文件，尝试从 CSV / ZIP 自动转换…
+14:26:43 [INFO] PreprocessingPipeline — 发现 731 个 ZIP 文件，开始提取 CSV 并转换为 Parquet 缓存…
+14:26:43 [INFO] PreprocessingPipeline — 原始数据 → Parquet 缓存完成: 731 个文件，缓存目录: /Volumes/毕设实验/test3/datasets/_parquet_cache
+14:26:43 [INFO] PreprocessingPipeline — 发现 731 个 Parquet 文件，开始逐文件读取…
+14:26:43 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_01.parquet
+14:26:44 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_02.parquet
+14:26:44 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_03.parquet
+14:26:44 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_04.parquet
+14:26:44 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_05.parquet
+14:26:44 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_06.parquet
+14:26:44 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_07.parquet
+14:26:44 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_08.parquet
+14:26:44 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_09.parquet
+14:26:44 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_10.parquet
+14:26:44 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_11.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_12.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_13.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_14.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_15.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_16.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_17.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_18.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_19.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_20.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_21.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_22.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_23.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_24.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_25.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_26.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_27.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_28.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_29.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_30.parquet
+14:26:45 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_01_31.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_01.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_02.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_03.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_04.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_05.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_06.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_07.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_08.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_09.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_10.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_11.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_12.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_13.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_14.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_15.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_16.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_17.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_18.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_19.parquet
+14:26:46 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_20.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_21.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_22.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_23.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_24.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_25.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_26.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_27.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_02_28.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_01.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_02.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_03.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_04.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_05.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_06.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_07.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_08.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_09.parquet
+14:26:47 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_10.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_11.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_12.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_13.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_14.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_15.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_16.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_17.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_18.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_19.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_20.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_21.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_22.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_23.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_24.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_25.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_26.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_27.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_28.parquet
+14:26:48 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_29.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_30.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_03_31.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_01.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_02.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_03.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_04.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_05.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_06.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_07.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_08.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_09.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_10.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_11.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_12.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_13.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_14.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_15.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_16.parquet
+14:26:49 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_17.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_18.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_19.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_20.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_21.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_22.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_23.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_24.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_25.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_26.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_27.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_28.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_29.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_04_30.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_01.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_02.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_03.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_04.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_05.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_06.parquet
+14:26:50 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_07.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_08.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_09.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_10.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_11.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_12.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_13.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_14.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_15.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_16.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_17.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_18.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_19.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_20.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_21.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_22.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_23.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_24.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_25.parquet
+14:26:51 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_26.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_27.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_28.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_29.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_30.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_05_31.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_01.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_02.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_03.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_04.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_05.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_06.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_07.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_08.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_09.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_10.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_11.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_12.parquet
+14:26:52 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_13.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_14.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_15.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_16.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_17.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_18.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_19.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_20.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_21.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_22.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_23.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_24.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_25.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_26.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_27.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_28.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_29.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_06_30.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_01.parquet
+14:26:53 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_02.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_03.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_04.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_05.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_06.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_07.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_08.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_09.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_10.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_11.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_12.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_13.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_14.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_15.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_16.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_17.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_18.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_19.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_20.parquet
+14:26:54 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_21.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_22.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_23.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_24.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_25.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_26.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_27.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_28.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_29.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_30.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_07_31.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_01.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_02.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_03.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_04.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_05.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_06.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_07.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_08.parquet
+14:26:55 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_09.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_10.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_11.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_12.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_13.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_14.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_15.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_16.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_17.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_18.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_19.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_20.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_21.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_22.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_23.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_24.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_25.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_26.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_27.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_28.parquet
+14:26:56 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_29.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_30.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_08_31.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_01.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_02.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_03.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_04.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_05.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_06.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_07.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_08.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_09.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_10.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_11.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_12.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_13.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_14.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_15.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_16.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_17.parquet
+14:26:57 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_18.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_19.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_20.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_21.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_22.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_23.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_24.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_25.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_26.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_27.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_28.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_29.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_09_30.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_01.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_02.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_03.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_04.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_05.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_06.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_07.parquet
+14:26:58 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_08.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_09.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_10.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_11.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_12.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_13.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_14.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_15.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_16.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_17.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_18.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_19.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_20.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_21.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_22.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_23.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_24.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_25.parquet
+14:26:59 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_26.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_27.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_28.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_29.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_30.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_10_31.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_01.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_02.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_03.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_04.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_05.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_06.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_07.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_08.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_09.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_10.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_11.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_12.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_13.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_14.parquet
+14:27:00 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_15.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_16.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_17.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_18.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_19.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_20.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_21.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_22.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_23.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_24.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_25.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_26.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_27.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_28.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_29.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_11_30.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_01.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_02.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_03.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_04.parquet
+14:27:01 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_05.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_06.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_07.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_08.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_09.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_10.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_11.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_12.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_13.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_14.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_15.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_16.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_17.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_18.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_19.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_20.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_21.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_22.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_23.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_24.parquet
+14:27:02 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_25.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_26.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_27.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_28.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_29.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_30.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2023_12_31.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_01.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_02.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_03.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_04.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_05.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_06.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_07.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_08.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_09.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_10.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_11.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_12.parquet
+14:27:03 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_13.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_14.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_15.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_16.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_17.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_18.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_19.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_20.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_21.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_22.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_23.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_24.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_25.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_26.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_27.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_28.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_29.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_30.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_01_31.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_01.parquet
+14:27:04 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_02.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_03.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_04.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_05.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_06.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_07.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_08.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_09.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_10.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_11.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_12.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_13.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_14.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_15.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_16.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_17.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_18.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_19.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_20.parquet
+14:27:05 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_21.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_22.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_23.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_24.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_25.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_26.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_27.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_28.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_02_29.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_01.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_02.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_03.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_04.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_05.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_06.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_07.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_08.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_09.parquet
+14:27:06 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_10.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_11.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_12.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_13.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_14.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_15.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_16.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_17.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_18.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_19.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_20.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_21.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_22.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_23.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_24.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_25.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_26.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_27.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_28.parquet
+14:27:07 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_29.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_30.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_03_31.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_01.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_02.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_03.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_04.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_05.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_06.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_07.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_08.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_09.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_10.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_11.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_12.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_13.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_14.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_15.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_16.parquet
+14:27:08 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_17.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_18.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_19.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_20.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_21.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_22.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_23.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_24.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_25.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_26.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_27.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_28.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_29.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_04_30.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_01.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_02.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_03.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_04.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_05.parquet
+14:27:09 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_06.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_07.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_08.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_09.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_10.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_11.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_12.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_13.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_14.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_15.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_16.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_17.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_18.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_19.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_20.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_21.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_22.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_23.parquet
+14:27:10 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_24.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_25.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_26.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_27.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_28.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_29.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_30.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_05_31.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_01.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_02.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_03.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_04.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_05.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_06.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_07.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_08.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_09.parquet
+14:27:11 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_10.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_11.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_12.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_13.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_14.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_15.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_16.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_17.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_18.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_19.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_20.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_21.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_22.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_23.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_24.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_25.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_26.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_27.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_28.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_29.parquet
+14:27:12 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_06_30.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_01.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_02.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_03.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_04.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_05.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_06.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_07.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_08.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_09.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_10.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_11.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_12.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_13.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_14.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_15.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_16.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_17.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_18.parquet
+14:27:13 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_19.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_20.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_21.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_22.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_23.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_24.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_25.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_26.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_27.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_28.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_29.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_30.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_07_31.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_01.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_02.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_03.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_04.parquet
+14:27:14 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_05.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_06.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_07.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_08.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_09.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_10.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_11.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_12.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_13.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_14.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_15.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_16.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_17.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_18.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_19.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_20.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_21.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_22.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_23.parquet
+14:27:15 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_24.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_25.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_26.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_27.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_28.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_29.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_30.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_08_31.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_01.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_02.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_03.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_04.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_05.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_06.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_07.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_08.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_09.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_10.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_11.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_12.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_13.parquet
+14:27:16 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_14.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_15.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_16.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_17.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_18.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_19.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_20.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_21.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_22.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_23.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_24.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_25.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_26.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_27.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_28.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_29.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_09_30.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_01.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_02.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_03.parquet
+14:27:17 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_04.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_05.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_06.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_07.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_08.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_09.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_10.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_11.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_12.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_13.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_14.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_15.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_16.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_17.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_18.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_19.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_20.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_21.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_22.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_23.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_24.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_25.parquet
+14:27:18 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_26.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_27.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_28.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_29.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_30.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_10_31.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_01.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_02.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_03.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_04.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_05.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_06.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_07.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_08.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_09.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_10.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_11.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_12.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_13.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_14.parquet
+14:27:19 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_15.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_16.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_17.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_18.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_19.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_20.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_21.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_22.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_23.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_24.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_25.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_26.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_27.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_28.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_29.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_11_30.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_01.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_02.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_03.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_04.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_05.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_06.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_07.parquet
+14:27:20 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_08.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_09.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_10.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_11.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_12.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_13.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_14.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_15.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_16.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_17.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_18.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_19.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_20.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_21.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_22.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_23.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_24.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_25.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_26.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_27.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_28.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_29.parquet
+14:27:21 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_30.parquet
+14:27:22 [INFO] PreprocessingPipeline — 读取文件: AIS_2024_12_31.parquet
+14:27:22 [INFO] PreprocessingPipeline — 提前地理过滤汇总: 73152950 → 73152950 (删除 0, 总削减率 0.0%)
+14:27:22 [INFO] PreprocessingPipeline — 合并所有批次文件…
+14:27:23 [INFO] PreprocessingPipeline — 合并后总行数: 73152950
+14:27:37 [INFO] PreprocessingPipeline — 批次边界去重: 删除 21313 条跨批次重复记录
+14:27:54 [WARNING] PreprocessingPipeline — MMSI 格式校验: 删除 871 条格式不合法记录
+14:28:03 [INFO] PreprocessingPipeline — MMSI 校验: 73131637 → 73130766 （删除 871 条）
+14:28:03 [INFO] PreprocessingPipeline — 船型过滤（MMSI 级多数票策略）…
+14:28:09 [WARNING] PreprocessingPipeline —   1094 个 MMSI 在 [70, 89] 内无有效船型，整体丢弃
+14:28:16 [INFO] PreprocessingPipeline — 船型过滤完成: 3910 → 2816 个 MMSI, 73130766 → 17915825 条记录
+14:28:17 [INFO] PreprocessingPipeline —   AIS 特殊值 SOG=102.3: 设为 NaN（50414 条）
+14:28:17 [INFO] PreprocessingPipeline —   AIS 特殊值 COG=360: 归零为 0.0（90362 条）
+14:28:17 [INFO] PreprocessingPipeline —   AIS 特殊值 Heading=511: 设为 NaN（572397 条）
+14:28:17 [INFO] PreprocessingPipeline —   AIS 特殊值 Status=15: 设为 NaN（122619 条）
+14:28:17 [INFO] PreprocessingPipeline — AIS 特殊编码值处理: 17915825 → 17915825 行（净删除 0 行）
+14:28:18 [INFO] PreprocessingPipeline —   物理过滤 SOG: 删除 173 行
+14:28:40 [INFO] PreprocessingPipeline — 重复行处理完成: 共删除 0 行重复记录
+14:28:40 [INFO] PreprocessingPipeline — 
+【步骤 2】坐标系投影 WGS84 → UTM Zone 11N
+14:28:40 [INFO] PreprocessingPipeline — 坐标系投影: WGS84 → UTM Zone 11N…
+14:28:41 [INFO] PreprocessingPipeline — 投影完成: x_m ∈ [360677, 425677] m, y_m ∈ [3707046, 3752081] m
+14:28:42 [INFO] PreprocessingPipeline — 
+【步骤 3】MMSI 碰撞检测
+14:28:42 [INFO] PreprocessingPipeline — MMSI 碰撞检测…
+14:28:48 [INFO] PreprocessingPipeline — 碰撞检测: 5867 个碰撞点, 涉及 840 个 MMSI （29.8%）
+14:28:48 [WARNING] PreprocessingPipeline — MMSI 碰撞比例 29.8% > 5%，建议检查地理边界过滤参数是否过宽
+14:28:48 [INFO] PreprocessingPipeline — 
+【步骤 4】分组排序与四层切段
+14:28:53 [INFO] PreprocessingPipeline — 四层切段条件 → 赋予 traj_id…
+14:29:06 [INFO] PreprocessingPipeline — 碰撞段丢弃: 5867 个轨迹段（包含碰撞点）整体删除
+14:29:06 [INFO] PreprocessingPipeline — 切段完成: 共生成 18383 个轨迹段 (traj_id)
+14:29:06 [INFO] PreprocessingPipeline — 
+【步骤 5】停泊检测与剔除
+14:29:06 [INFO] PreprocessingPipeline — 向量化停泊检测（全量数据模式）…
+14:30:00 [INFO] PreprocessingPipeline — 向量化停泊检测: 删除 14295163 个停泊点 （剔除率 85.3%）
+14:30:00 [INFO] PreprocessingPipeline — 停泊剔除后重算 traj_id（完整四层切段）…
+14:30:00 [INFO] PreprocessingPipeline — 四层切段条件 → 赋予 traj_id…
+14:30:01 [INFO] PreprocessingPipeline — 切段完成: 共生成 25656 个轨迹段 (traj_id)
+14:30:01 [INFO] PreprocessingPipeline — 残段过滤（删除极短段）…
+14:30:03 [INFO] PreprocessingPipeline — 残段过滤: 25656 → 20924 个轨迹段, 2456428 → 2414270 条记录
+14:30:03 [INFO] PreprocessingPipeline — 
+【步骤 6】COG 圆周编码
+14:30:03 [INFO] PreprocessingPipeline — COG 圆周编码（sin/cos 双通道）…
+14:30:03 [INFO] PreprocessingPipeline —   sin_COG NaN 数: 0,   cos_COG NaN 数: 0
+14:30:03 [INFO] PreprocessingPipeline — 
+【步骤 7】120 秒重采样与子段划分
+14:30:03 [INFO] PreprocessingPipeline — 120 秒重采样（目标步长 120 秒）…
+14:30:04 [INFO] PreprocessingPipeline —   待重采样轨迹段数: 20924
+14:32:01 [WARNING] py.warnings — /Volumes/毕设实验/test3/files/chapter1_preprocessing.py:1598: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  df_resampled = pd.concat(results, ignore_index=True, sort=False)
+
+14:32:02 [INFO] PreprocessingPipeline — 重采样后总行数: 1520685
+14:32:02 [INFO] PreprocessingPipeline — sin/cos 单位圆重归一化（插值点）…
+14:32:03 [INFO] PreprocessingPipeline —   归一化完成，37637 个插值点，单位圆误差均值 = 2.87e-08
+14:32:03 [INFO] PreprocessingPipeline — dropna 截断 + sub_seg 子段划分…
+14:32:03 [INFO] PreprocessingPipeline —   dropna 删除 69639 行超限 NaN 格
+14:32:04 [INFO] PreprocessingPipeline — sub_seg 划分: 27353 → 21534 个子段, 共 1396622 条记录
+14:32:04 [INFO] PreprocessingPipeline — 
+【步骤 8】5 维运动学特征构造
+14:32:04 [INFO] PreprocessingPipeline — 构造 5 维运动学特征…
+14:32:04 [INFO] PreprocessingPipeline —   删除差分首点 NaN: 21534 行
+14:32:04 [INFO] PreprocessingPipeline — 5 维特征构造完成, 剩余 1375088 条记录, 21534 个轨迹段
+14:32:04 [INFO] PreprocessingPipeline — 
+【步骤 9】数据集划分
+14:32:04 [INFO] PreprocessingPipeline — 数据集划分（MMSI 级时间滚动 70/15/15）…
+14:32:05 [INFO] PreprocessingPipeline — 训练集: 1951 MMSI, 9477 轨迹段
+验证集: 418 MMSI,   3534 轨迹段
+测试集: 419 MMSI,  8523 轨迹段
+14:32:05 [INFO] PreprocessingPipeline — 防泄露断言通过: 三个子集 MMSI 完全互不重叠
+14:32:05 [INFO] PreprocessingPipeline — 
+验证训练集预处理质量：
+14:32:05 [INFO] PreprocessingPipeline — ============================================================
+14:32:05 [INFO] PreprocessingPipeline — 预处理健全性验证节点
+14:32:05 [INFO] PreprocessingPipeline — ============================================================
+14:32:05 [INFO] PreprocessingPipeline —   插值比例: 1.68% ✓
+14:32:05 [INFO] PreprocessingPipeline —   sin²+cos²-1 均值: 2.86e-08 ✓
+14:32:05 [INFO] PreprocessingPipeline —   interp_flag 格式 {np.int64(0), np.int64(1)}: ✓
+14:32:05 [INFO] PreprocessingPipeline —   子段最小点数: 20 ✓
+14:32:05 [INFO] PreprocessingPipeline — ============================================================
+14:32:08 [INFO] PreprocessingPipeline — 
+预处理完成，结果已保存至 /Volumes/毕设实验/test3/files/outputs/preprocessing
+14:32:10 [INFO] run_pipeline —   [DataFrame] 保存 train_df (605447 行) → /Volumes/毕设实验/test3/files/outputs/preprocessing/train_df.parquet
+14:32:11 [INFO] run_pipeline —   [DataFrame] 保存 val_df (235717 行) → /Volumes/毕设实验/test3/files/outputs/preprocessing/val_df.parquet
+14:32:12 [INFO] run_pipeline —   [DataFrame] 保存 test_df (533924 行) → /Volumes/毕设实验/test3/files/outputs/preprocessing/test_df.parquet
+14:32:14 [INFO] run_pipeline —   [DataFrame] 保存 preprocessed_all (1375088 行) → /Volumes/毕设实验/test3/files/outputs/preprocessing/preprocessed_all.parquet
+14:32:14 [INFO] run_pipeline —   [Checkpoint] preproc_meta → /Volumes/毕设实验/test3/files/outputs/preprocessing/preproc_meta.json (JSON)
+14:32:14 [INFO] run_pipeline — 
+[第一章完成] 耗时 331.1s | 训练轨迹=9477 | 验证轨迹=3534 | 测试轨迹=8523
+14:32:14 [INFO] run_pipeline — 
+════════════════════════════════════════════════════════════
+14:32:14 [INFO] run_pipeline —   第二章：两级聚类（步骤 10–15）
+14:32:14 [INFO] run_pipeline — ════════════════════════════════════════════════════════════
+14:32:14 [INFO] ClusteringPipeline — ======================================================================
+14:32:14 [INFO] ClusteringPipeline — 第二章：两级聚类架构
+14:32:14 [INFO] ClusteringPipeline — ======================================================================
+14:32:14 [INFO] ClusteringPipeline — 
+【步骤 10】粗聚类特征构造与归一化 PCA
+14:32:14 [INFO] ClusteringPipeline — 计算 12 维粗聚类特征向量（含空间特征）…
+14:32:16 [INFO] ClusteringPipeline — 粗聚类特征矩阵: shape=(9477, 12), traj_id 总数=9477
+14:32:16 [INFO] ClusteringPipeline — 防泄露断言通过: 聚类输入 9477 条轨迹均属于训练集
+14:32:16 [INFO] ClusteringPipeline — MinMax 归一化 + PCA 降维…
+14:32:16 [INFO] ClusteringPipeline —   已对粗聚类特征按列 Winsorize（尾部各 1.5%）以降低极端值对 PCA 的影响
+14:32:16 [INFO] ClusteringPipeline —   空间特征列 [8, 9, 10, 11] 已做 Z-score 标准化后再 MinMax
+14:32:16 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:335: RuntimeWarning: divide by zero encountered in matmul
+  Q, _ = normalizer(A @ Q)
+
+14:32:16 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:335: RuntimeWarning: overflow encountered in matmul
+  Q, _ = normalizer(A @ Q)
+
+14:32:16 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:335: RuntimeWarning: invalid value encountered in matmul
+  Q, _ = normalizer(A @ Q)
+
+14:32:16 [INFO] ClusteringPipeline —   累积方差 ≥ 90% 需要 K=6 个主成分（原始 12 维）
+14:32:16 [INFO] ClusteringPipeline —   各主成分方差贡献率: [0.249 0.234 0.213 0.133 0.046 0.044 0.031 0.022]
+14:32:16 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:335: RuntimeWarning: divide by zero encountered in matmul
+  Q, _ = normalizer(A @ Q)
+
+14:32:16 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:335: RuntimeWarning: overflow encountered in matmul
+  Q, _ = normalizer(A @ Q)
+
+14:32:16 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:335: RuntimeWarning: invalid value encountered in matmul
+  Q, _ = normalizer(A @ Q)
+
+14:32:16 [INFO] ClusteringPipeline —   PCA 变换后特征矩阵 shape: (9477, 6)
+14:32:17 [INFO] ClusteringPipeline — 
+【步骤 11】HDBSCAN 粗聚类
+14:32:17 [INFO] ClusteringPipeline — HDBSCAN 参数搜索 (N=9477 条训练轨迹)…
+14:32:17 [INFO] ClusteringPipeline —   k-distance 图肘点参考 ε ≈ 0.1457
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:19 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:20 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:21 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:22 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:23 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:24 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+
+14:32:25 [WARNING] py.warnings — /Volumes/毕设实验/test3/.venv/lib/python3.9/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+
+14:32:25 [INFO] ClusteringPipeline — 
+前 5 组候选 HDBSCAN 参数（请进行地理可解释性人工验证 [§25.3]）：
+14:32:25 [INFO] ClusteringPipeline —  min_cluster_size  min_samples  n_clusters  noise_ratio  silhouette  calinski_harabasz  davies_bouldin
+               99           10           7     0.191938    0.587392        7867.738493        0.650636
+               99            6           7     0.181387    0.579268        7653.968237        0.654179
+               99            9           7     0.179804    0.580886        7775.572405        0.664301
+               99            8           7     0.172312    0.571232        7322.445905        0.662259
+               99            5           7     0.167247    0.570905        7490.274490        0.662737
+14:32:25 [INFO] ClusteringPipeline — 使用自动推荐参数: min_cluster_size=99, min_samples=10
+14:32:25 [INFO] ClusteringPipeline — 执行 HDBSCAN 粗聚类 (min_cluster_size=99, min_samples=10)…
+14:32:25 [INFO] ClusteringPipeline — 粗聚类完成: 7 个簇, 噪声比例 19.2%
+14:32:26 [INFO] ClusteringPipeline — 粗聚类小簇合并处理…
+14:32:26 [INFO] ClusteringPipeline —   无粗聚类小簇，跳过合并
+14:32:26 [INFO] ClusteringPipeline — 
+【步骤 11.5】粗簇 SSPD 矩阵计算与 Medoid 提取
+14:32:26 [INFO] ClusteringPipeline — 步骤 11.5：粗簇 SSPD 矩阵计算与 Medoid 提取…
+14:32:26 [INFO] ClusteringPipeline —   粗簇 C0: 142 条训练轨迹
+14:32:27 [INFO] ClusteringPipeline —   计算 SSPD 矩阵 (N=142) for cluster C0…
+14:32:27 [INFO] ClusteringPipeline —   已保存 traj_order_C0.json
+14:32:28 [INFO] ClusteringPipeline —   SSPD 矩阵计算完成: shape=(142, 142), 均值=450.8m, 最大值=2165.9m
+14:32:28 [INFO] ClusteringPipeline —   C0 Medoid: 311000322_5_s0 (T=76, SSPD 行和=47891.5)
+14:32:28 [INFO] ClusteringPipeline —   粗簇 C1: 1855 条训练轨迹
+14:32:29 [INFO] ClusteringPipeline —   计算 SSPD 矩阵 (N=1855) for cluster C1…
+14:32:29 [INFO] ClusteringPipeline —   已保存 traj_order_C1.json
+14:33:55 [INFO] ClusteringPipeline —   SSPD 矩阵计算完成: shape=(1855, 1855), 均值=2231.3m, 最大值=14439.6m
+14:33:55 [INFO] ClusteringPipeline —   C1 Medoid: 477398000_1_s0 (T=126, SSPD 行和=2575200.0)
+14:33:55 [INFO] ClusteringPipeline —   粗簇 C2: 1172 条训练轨迹
+14:33:56 [INFO] ClusteringPipeline —   计算 SSPD 矩阵 (N=1172) for cluster C2…
+14:33:56 [INFO] ClusteringPipeline —   已保存 traj_order_C2.json
+14:34:08 [INFO] ClusteringPipeline —   SSPD 矩阵计算完成: shape=(1172, 1172), 均值=1634.2m, 最大值=7854.1m
+14:34:08 [INFO] ClusteringPipeline —   C2 Medoid: 636014059_17_s0 (T=47, SSPD 行和=1115015.5)
+14:34:08 [INFO] ClusteringPipeline —   粗簇 C3: 1692 条训练轨迹
+14:34:09 [INFO] ClusteringPipeline —   计算 SSPD 矩阵 (N=1692) for cluster C3…
+14:34:09 [INFO] ClusteringPipeline —   已保存 traj_order_C3.json
+14:34:53 [INFO] ClusteringPipeline —   SSPD 矩阵计算完成: shape=(1692, 1692), 均值=2322.3m, 最大值=17480.0m
+14:34:53 [INFO] ClusteringPipeline —   C3 Medoid: 636093111_3_s0 (T=98, SSPD 行和=2431139.2)
+14:34:53 [INFO] ClusteringPipeline —   粗簇 C4: 523 条训练轨迹
+14:34:53 [INFO] ClusteringPipeline —   计算 SSPD 矩阵 (N=523) for cluster C4…
+14:34:53 [INFO] ClusteringPipeline —   已保存 traj_order_C4.json
+14:34:54 [INFO] ClusteringPipeline —   SSPD 矩阵计算完成: shape=(523, 523), 均值=3059.5m, 最大值=10138.1m
+14:34:54 [INFO] ClusteringPipeline —   C4 Medoid: 477829700_2_s0 (T=22, SSPD 行和=1145424.0)
+14:34:54 [INFO] ClusteringPipeline —   粗簇 C5: 971 条训练轨迹
+14:34:55 [INFO] ClusteringPipeline —   计算 SSPD 矩阵 (N=971) for cluster C5…
+14:34:55 [INFO] ClusteringPipeline —   已保存 traj_order_C5.json
+14:35:00 [INFO] ClusteringPipeline —   SSPD 矩阵计算完成: shape=(971, 971), 均值=2948.6m, 最大值=12570.6m
+14:35:00 [INFO] ClusteringPipeline —   C5 Medoid: 636014485_5_s1 (T=32, SSPD 行和=1882697.9)
+14:35:00 [INFO] ClusteringPipeline —   粗簇 C6: 1303 条训练轨迹
+14:35:01 [INFO] ClusteringPipeline —   计算 SSPD 矩阵 (N=1303) for cluster C6…
+14:35:01 [INFO] ClusteringPipeline —   已保存 traj_order_C6.json
+14:35:24 [INFO] ClusteringPipeline —   SSPD 矩阵计算完成: shape=(1303, 1303), 均值=1746.1m, 最大值=8094.8m
+14:35:24 [INFO] ClusteringPipeline —   C6 Medoid: 431647000_1_s0 (T=112, SSPD 行和=1206792.1)
+14:35:24 [INFO] ClusteringPipeline — 
+【步骤 12】细聚类（DBSCAN + SSPD precomputed）
+14:35:24 [INFO] ClusteringPipeline — 步骤 12：细聚类（DBSCAN + SSPD precomputed）…
+14:35:25 [INFO] ClusteringPipeline —   粗簇 C0: 最优细聚类参数 ε=300.4m, MinPts=5, 轮廓系数=-inf
+14:35:25 [INFO] ClusteringPipeline —   粗簇 C1: 最优细聚类参数 ε=528.7m, MinPts=7, 轮廓系数=0.478
+14:35:26 [INFO] ClusteringPipeline —   粗簇 C2: 最优细聚类参数 ε=520.0m, MinPts=5, 轮廓系数=-inf
+14:35:26 [INFO] ClusteringPipeline —   粗簇 C3: 最优细聚类参数 ε=324.6m, MinPts=8, 轮廓系数=0.326
+14:35:27 [INFO] ClusteringPipeline —   粗簇 C4: 最优细聚类参数 ε=1353.5m, MinPts=5, 轮廓系数=-inf
+14:35:27 [INFO] ClusteringPipeline —   粗簇 C5: 最优细聚类参数 ε=622.1m, MinPts=20, 轮廓系数=0.687
+14:35:28 [INFO] ClusteringPipeline —   粗簇 C6: 最优细聚类参数 ε=550.9m, MinPts=5, 轮廓系数=-inf
+14:35:28 [INFO] ClusteringPipeline — 细聚类完成：全局共 12 个细粒度子簇
+14:35:28 [INFO] ClusteringPipeline — 
+【步骤 13】细簇 Medoid 提取与样本质量分级
+14:35:28 [INFO] ClusteringPipeline — 步骤 13：细粒度子簇 Medoid 提取…
+14:35:29 [INFO] ClusteringPipeline —   C0_F0: Medoid=311000322_5_s0, 簇半径=388.5m
+14:35:29 [INFO] ClusteringPipeline —   C1_F0: Medoid=477398000_1_s0, 簇半径=1941.4m
+14:35:30 [INFO] ClusteringPipeline —   C1_F1: Medoid=255806499_15_s0, 簇半径=573.3m
+14:35:30 [INFO] ClusteringPipeline —   C2_F0: Medoid=636014059_17_s0, 簇半径=823.9m
+14:35:30 [INFO] ClusteringPipeline —   C3_F0: Medoid=636093111_3_s0, 簇半径=1855.1m
+14:35:31 [INFO] ClusteringPipeline —   C3_F1: Medoid=303031000_48_s0, 簇半径=464.2m
+14:35:31 [INFO] ClusteringPipeline —   C3_F2: Medoid=366758000_38_s0, 簇半径=437.4m
+14:35:31 [INFO] ClusteringPipeline —   C4_F0: Medoid=538006449_3_s0, 簇半径=1568.8m
+14:35:31 [INFO] ClusteringPipeline —   C4_F1: Medoid=566288000_2_s0, 簇半径=617.8m
+14:35:32 [INFO] ClusteringPipeline —   C5_F0: Medoid=636014485_5_s1, 簇半径=1210.1m
+14:35:32 [INFO] ClusteringPipeline —   C5_F1: Medoid=255806386_4_s0, 簇半径=688.0m
+14:35:32 [INFO] ClusteringPipeline —   C6_F0: Medoid=431647000_1_s0, 簇半径=1063.0m
+14:35:32 [INFO] ClusteringPipeline — 三层样本质量分级…
+14:35:32 [INFO] ClusteringPipeline —   C0_F0: 高质量=97, 次要=26, 离群=7
+14:35:32 [INFO] ClusteringPipeline —   C1_F0: 高质量=1304, 次要=348, 离群=87
+14:35:32 [INFO] ClusteringPipeline —   C1_F1: 高质量=5, 次要=1, 离群=1
+14:35:32 [INFO] ClusteringPipeline —   C2_F0: 高质量=872, 次要=232, 离群=59
+14:35:32 [INFO] ClusteringPipeline —   C3_F0: 高质量=1087, 次要=289, 离群=73
+14:35:32 [INFO] ClusteringPipeline —   C3_F1: 高质量=19, 次要=5, 离群=2
+14:35:32 [INFO] ClusteringPipeline —   C3_F2: 高质量=9, 次要=2, 离群=1
+14:35:32 [INFO] ClusteringPipeline —   C4_F0: 高质量=258, 次要=68, 离群=18
+14:35:32 [INFO] ClusteringPipeline —   C4_F1: 高质量=133, 次要=36, 离群=9
+14:35:32 [INFO] ClusteringPipeline —   C5_F0: 高质量=487, 次要=129, 离群=33
+14:35:32 [INFO] ClusteringPipeline —   C5_F1: 高质量=190, 次要=51, 离群=13
+14:35:32 [INFO] ClusteringPipeline —   C6_F0: 高质量=973, 次要=260, 离群=65
+14:35:33 [INFO] ClusteringPipeline — 
+【步骤 14】计算推断噪声阈值（L_in 步前缀）
+14:35:33 [INFO] ClusteringPipeline — 步骤 14：计算推断噪声阈值（L_in=10 步前缀）…
+14:35:35 [INFO] ClusteringPipeline — 噪声阈值: 均值=2825.3m, 均值+2σ=11148.4m（使用 9477 条训练轨迹前缀）
+14:35:35 [INFO] ClusteringPipeline — 
+【步骤 15】验证集簇分配预计算（Method B）
+14:35:35 [INFO] ClusteringPipeline — 步骤 15：验证集簇分配预计算（L_in=10 步前缀）…
+14:35:36 [INFO] ClusteringPipeline — 验证集分配完成: 3534 条验证轨迹, 其中 197 条路由到 CV 回退
+14:35:36 [INFO] ClusteringPipeline — 
+两级聚类管线完成！
+14:35:36 [INFO] run_pipeline —   [加载] coarse_cluster_meta ← /Volumes/毕设实验/test3/files/outputs/clustering/coarse_cluster_meta.json
+14:35:36 [INFO] run_pipeline —   [加载] coarse_assignment_meta ← /Volumes/毕设实验/test3/files/outputs/clustering/coarse_assignment_meta.json
+14:35:41 [INFO] run_pipeline —   [Checkpoint] cluster_pipeline_meta → /Volumes/毕设实验/test3/files/outputs/clustering/cluster_pipeline_meta.json (JSON)
+14:35:41 [INFO] run_pipeline — 
+[第二章完成] 耗时 206.7s | 粗聚类簇数=7
+14:35:41 [INFO] run_pipeline — 
+════════════════════════════════════════════════════════════
+14:35:41 [INFO] run_pipeline —   第三章：分簇专家模型训练（步骤 16–17）
+14:35:41 [INFO] run_pipeline — ════════════════════════════════════════════════════════════
+14:35:41 [INFO] ch3_training — [第三章] 使用设备: cpu
+14:35:41 [INFO] ch3_training — 
+────────────────────────────────────────────────────────────
+14:35:41 [INFO] ch3_training — [步骤 16] 逐簇归一化参数拟合
+14:35:41 [INFO] ch3_training — [Scaler] 拟合 C0_F0（130 条轨迹）...
+14:35:41 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C0_F0.json
+14:35:41 [INFO] ch3_training — [Scaler] 拟合 C1_F0（1739 条轨迹）...
+14:35:41 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C1_F0.json
+14:35:41 [INFO] ch3_training — [Scaler] C1_F1 轨迹数 7 < 30，跳过独立归一化
+14:35:41 [INFO] ch3_training — [Scaler] 拟合 C2_F0（1163 条轨迹）...
+14:35:41 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C2_F0.json
+14:35:41 [INFO] ch3_training — [Scaler] 拟合 C3_F0（1449 条轨迹）...
+14:35:41 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C3_F0.json
+14:35:41 [INFO] ch3_training — [Scaler] C3_F1 轨迹数 26 < 30，跳过独立归一化
+14:35:41 [INFO] ch3_training — [Scaler] C3_F2 轨迹数 12 < 30，跳过独立归一化
+14:35:41 [INFO] ch3_training — [Scaler] 拟合 C4_F0（344 条轨迹）...
+14:35:41 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C4_F0.json
+14:35:41 [INFO] ch3_training — [Scaler] 拟合 C4_F1（178 条轨迹）...
+14:35:41 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C4_F1.json
+14:35:41 [INFO] ch3_training — [Scaler] 拟合 C5_F0（649 条轨迹）...
+14:35:41 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C5_F0.json
+14:35:41 [INFO] ch3_training — [Scaler] 拟合 C5_F1（254 条轨迹）...
+14:35:41 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C5_F1.json
+14:35:41 [INFO] ch3_training — [Scaler] 拟合 C6_F0（1298 条轨迹）...
+14:35:41 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C6_F0.json
+14:35:41 [INFO] ch3_training — [Scaler] 拟合 C0_global（142 条轨迹）...
+14:35:42 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C0_global.json
+14:35:42 [INFO] ch3_training — [Scaler] 拟合 C1_global（1855 条轨迹）...
+14:35:42 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C1_global.json
+14:35:42 [INFO] ch3_training — [Scaler] 拟合 C2_global（1172 条轨迹）...
+14:35:42 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C2_global.json
+14:35:42 [INFO] ch3_training — [Scaler] 拟合 C3_global（1692 条轨迹）...
+14:35:42 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C3_global.json
+14:35:42 [INFO] ch3_training — [Scaler] 拟合 C4_global（523 条轨迹）...
+14:35:42 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C4_global.json
+14:35:42 [INFO] ch3_training — [Scaler] 拟合 C5_global（971 条轨迹）...
+14:35:42 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C5_global.json
+14:35:42 [INFO] ch3_training — [Scaler] 拟合 C6_global（1303 条轨迹）...
+14:35:42 [INFO] ch3_training —   → 保存 /Volumes/毕设实验/test3/files/outputs/models/scaler_C6_global.json
+14:35:42 [INFO] ch3_training — [步骤 16] 归一化参数拟合完成，共 16 个 scaler
+14:35:42 [INFO] ch3_training — [步骤 15] 使用 chapter2 产出的验证集簇分配（3534 条轨迹）
+14:35:42 [INFO] ch3_training — 
+────────────────────────────────────────────────────────────
+14:35:42 [INFO] ch3_training — [核查] 训练前健全性验证...
+14:35:42 [INFO] ch3_training —   C0_F0: 训练轨迹=130, 验证分配=497, val/train=3.82
+14:35:42 [WARNING] ch3_training —   [路由异常提示] C0_F0 的 val/train 比例异常（3.82），请核查 Method B 分配与簇路由一致性
+14:35:42 [INFO] ch3_training —   C1_F0: 训练轨迹=1739, 验证分配=301, val/train=0.17
+14:35:42 [INFO] ch3_training —   C2_F0: 训练轨迹=1163, 验证分配=170, val/train=0.15
+14:35:42 [INFO] ch3_training —   C3_F0: 训练轨迹=1449, 验证分配=461, val/train=0.32
+14:35:42 [INFO] ch3_training —   C4_F0: 训练轨迹=344, 验证分配=332, val/train=0.97
+14:35:42 [INFO] ch3_training —   C4_F1: 训练轨迹=178, 验证分配=520, val/train=2.92
+14:35:42 [INFO] ch3_training —   C5_F0: 训练轨迹=649, 验证分配=338, val/train=0.52
+14:35:42 [INFO] ch3_training —   C5_F1: 训练轨迹=254, 验证分配=9, val/train=0.04
+14:35:42 [WARNING] ch3_training —   [路由异常提示] C5_F1 的 val/train 比例异常（0.04），请核查 Method B 分配与簇路由一致性
+14:35:42 [INFO] ch3_training —   C6_F0: 训练轨迹=1298, 验证分配=47, val/train=0.04
+14:35:42 [WARNING] ch3_training —   [路由异常提示] C6_F0 的 val/train 比例异常（0.04），请核查 Method B 分配与簇路由一致性
+14:35:42 [INFO] ch3_training —   C0 粗簇通用模型训练数据量: 142
+14:35:42 [INFO] ch3_training —   C1 粗簇通用模型训练数据量: 1855
+14:35:42 [INFO] ch3_training —   C2 粗簇通用模型训练数据量: 1172
+14:35:42 [INFO] ch3_training —   C3 粗簇通用模型训练数据量: 1692
+14:35:42 [INFO] ch3_training —   C4 粗簇通用模型训练数据量: 523
+14:35:42 [INFO] ch3_training —   C5 粗簇通用模型训练数据量: 971
+14:35:42 [INFO] ch3_training —   C6 粗簇通用模型训练数据量: 1303
+14:35:42 [INFO] ch3_training — 
+────────────────────────────────────────────────────────────
+14:35:42 [INFO] ch3_training — [基线] 全局混合 GRU 基线训练（供评估与小簇迁移初始化）
+14:35:42 [INFO] ch3_training — 
+[Global Baseline] 训练全局混合 GRU 基线...
+14:35:42 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] global_baseline | n_train=7658 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+14:39:42 [INFO] ch3_training — [Sanity] global_baseline 随机初始化模型 ADE = 1.3495 nm
+14:42:55 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=0.1996 (inc=0.1900, pos=0.0318) | val_ADE=0.3955 nm | lr=5.00e-04
+14:44:57 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.1442 (inc=0.1385, pos=0.0190) | val_ADE=0.3257 nm | lr=5.00e-04
+14:47:09 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.1437 (inc=0.1381, pos=0.0184) | val_ADE=0.3045 nm | lr=5.00e-04
+14:49:11 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.1474 (inc=0.1418, pos=0.0187) | val_ADE=0.2988 nm | lr=5.00e-04
+14:51:12 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.1521 (inc=0.1462, pos=0.0193) | val_ADE=0.2931 nm | lr=5.00e-04
+14:53:11 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.1570 (inc=0.1509, pos=0.0201) | val_ADE=0.2755 nm | lr=5.00e-04
+14:55:13 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.1638 (inc=0.1573, pos=0.0215) | val_ADE=0.2757 nm | lr=5.00e-04
+14:57:11 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.1702 (inc=0.1633, pos=0.0230) | val_ADE=0.2509 nm | lr=5.00e-04
+14:59:14 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.1771 (inc=0.1698, pos=0.0244) | val_ADE=0.2493 nm | lr=5.00e-04
+15:01:15 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.1841 (inc=0.1761, pos=0.0265) | val_ADE=0.2478 nm | lr=5.00e-04
+15:03:18 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.1935 (inc=0.1847, pos=0.0292) | val_ADE=0.2413 nm | lr=5.00e-04
+15:05:16 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.1943 (inc=0.1855, pos=0.0294) | val_ADE=0.2390 nm | lr=5.00e-04
+15:07:20 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.1958 (inc=0.1868, pos=0.0299) | val_ADE=0.2424 nm | lr=5.00e-04
+15:09:21 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.1964 (inc=0.1874, pos=0.0301) | val_ADE=0.2393 nm | lr=5.00e-04
+15:11:22 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.1994 (inc=0.1900, pos=0.0313) | val_ADE=0.2412 nm | lr=5.00e-04
+15:13:23 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.1994 (inc=0.1901, pos=0.0311) | val_ADE=0.2459 nm | lr=5.00e-04
+15:15:24 [INFO] ch3_training —   Epoch  17/55 | TF=0.42 | loss=0.2020 (inc=0.1924, pos=0.0319) | val_ADE=0.2366 nm | lr=5.00e-04
+15:17:24 [INFO] ch3_training —   Epoch  18/55 | TF=0.41 | loss=0.2042 (inc=0.1944, pos=0.0327) | val_ADE=0.2349 nm | lr=5.00e-04
+15:19:37 [INFO] ch3_training —   Epoch  19/55 | TF=0.40 | loss=0.2080 (inc=0.1977, pos=0.0343) | val_ADE=0.2395 nm | lr=5.00e-04
+15:21:39 [INFO] ch3_training —   Epoch  20/55 | TF=0.39 | loss=0.2079 (inc=0.1976, pos=0.0342) | val_ADE=0.2358 nm | lr=5.00e-04
+15:23:40 [INFO] ch3_training —   Epoch  21/55 | TF=0.38 | loss=0.2115 (inc=0.2008, pos=0.0356) | val_ADE=0.2347 nm | lr=5.00e-04
+15:25:43 [INFO] ch3_training —   Epoch  22/55 | TF=0.36 | loss=0.2138 (inc=0.2028, pos=0.0365) | val_ADE=0.2377 nm | lr=5.00e-04
+15:27:45 [INFO] ch3_training —   Epoch  23/55 | TF=0.35 | loss=0.2154 (inc=0.2043, pos=0.0371) | val_ADE=0.2413 nm | lr=5.00e-04
+15:29:44 [INFO] ch3_training —   Epoch  24/55 | TF=0.34 | loss=0.2187 (inc=0.2071, pos=0.0385) | val_ADE=0.2328 nm | lr=5.00e-04
+15:31:47 [INFO] ch3_training —   Epoch  25/55 | TF=0.32 | loss=0.2205 (inc=0.2088, pos=0.0392) | val_ADE=0.2347 nm | lr=5.00e-04
+15:33:48 [INFO] ch3_training —   Epoch  26/55 | TF=0.31 | loss=0.2230 (inc=0.2110, pos=0.0403) | val_ADE=0.2372 nm | lr=5.00e-04
+15:35:52 [INFO] ch3_training —   Epoch  27/55 | TF=0.30 | loss=0.2247 (inc=0.2124, pos=0.0409) | val_ADE=0.2328 nm | lr=5.00e-04
+15:37:49 [INFO] ch3_training —   Epoch  28/55 | TF=0.29 | loss=0.2273 (inc=0.2147, pos=0.0419) | val_ADE=0.2343 nm | lr=5.00e-04
+15:39:53 [INFO] ch3_training —   Epoch  29/55 | TF=0.28 | loss=0.2300 (inc=0.2170, pos=0.0432) | val_ADE=0.2302 nm | lr=5.00e-04
+15:41:53 [INFO] ch3_training —   Epoch  30/55 | TF=0.26 | loss=0.2328 (inc=0.2195, pos=0.0442) | val_ADE=0.2325 nm | lr=5.00e-04
+15:43:55 [INFO] ch3_training —   Epoch  31/55 | TF=0.25 | loss=0.2363 (inc=0.2224, pos=0.0461) | val_ADE=0.2314 nm | lr=5.00e-04
+15:45:54 [INFO] ch3_training —   Epoch  32/55 | TF=0.24 | loss=0.2398 (inc=0.2255, pos=0.0475) | val_ADE=0.2327 nm | lr=5.00e-04
+15:47:57 [INFO] ch3_training —   Epoch  33/55 | TF=0.22 | loss=0.2409 (inc=0.2265, pos=0.0480) | val_ADE=0.2322 nm | lr=5.00e-04
+15:50:00 [INFO] ch3_training —   Epoch  34/55 | TF=0.21 | loss=0.2439 (inc=0.2290, pos=0.0495) | val_ADE=0.2293 nm | lr=5.00e-04
+15:52:02 [INFO] ch3_training —   Epoch  35/55 | TF=0.20 | loss=0.2482 (inc=0.2327, pos=0.0516) | val_ADE=0.2316 nm | lr=5.00e-04
+15:53:59 [INFO] ch3_training —   Epoch  36/55 | TF=0.19 | loss=0.2508 (inc=0.2350, pos=0.0526) | val_ADE=0.2299 nm | lr=5.00e-04
+15:55:59 [INFO] ch3_training —   Epoch  37/55 | TF=0.17 | loss=0.2545 (inc=0.2381, pos=0.0546) | val_ADE=0.2299 nm | lr=5.00e-04
+15:58:02 [INFO] ch3_training —   Epoch  38/55 | TF=0.16 | loss=0.2576 (inc=0.2407, pos=0.0563) | val_ADE=0.2340 nm | lr=5.00e-04
+16:00:05 [INFO] ch3_training —   Epoch  39/55 | TF=0.15 | loss=0.2616 (inc=0.2441, pos=0.0583) | val_ADE=0.2305 nm | lr=5.00e-04
+16:02:08 [INFO] ch3_training —   Epoch  40/55 | TF=0.14 | loss=0.2588 (inc=0.2418, pos=0.0569) | val_ADE=0.2270 nm | lr=2.50e-04
+16:04:11 [INFO] ch3_training —   Epoch  41/55 | TF=0.12 | loss=0.2604 (inc=0.2430, pos=0.0578) | val_ADE=0.2275 nm | lr=2.50e-04
+16:06:13 [INFO] ch3_training —   Epoch  42/55 | TF=0.11 | loss=0.2648 (inc=0.2468, pos=0.0601) | val_ADE=0.2299 nm | lr=2.50e-04
+16:08:16 [INFO] ch3_training —   Epoch  43/55 | TF=0.10 | loss=0.2695 (inc=0.2507, pos=0.0627) | val_ADE=0.2298 nm | lr=2.50e-04
+16:10:19 [INFO] ch3_training —   Epoch  44/55 | TF=0.09 | loss=0.2725 (inc=0.2532, pos=0.0643) | val_ADE=0.2289 nm | lr=2.50e-04
+16:12:21 [INFO] ch3_training —   Epoch  45/55 | TF=0.07 | loss=0.2762 (inc=0.2564, pos=0.0662) | val_ADE=0.2278 nm | lr=2.50e-04
+16:14:23 [INFO] ch3_training —   Epoch  46/55 | TF=0.06 | loss=0.2765 (inc=0.2565, pos=0.0668) | val_ADE=0.2274 nm | lr=1.25e-04
+16:16:26 [INFO] ch3_training —   Epoch  47/55 | TF=0.05 | loss=0.2806 (inc=0.2599, pos=0.0689) | val_ADE=0.2297 nm | lr=1.25e-04
+16:18:25 [INFO] ch3_training —   Epoch  48/55 | TF=0.04 | loss=0.2828 (inc=0.2618, pos=0.0702) | val_ADE=0.2278 nm | lr=1.25e-04
+16:20:27 [INFO] ch3_training —   Epoch  49/55 | TF=0.02 | loss=0.2874 (inc=0.2656, pos=0.0727) | val_ADE=0.2289 nm | lr=1.25e-04
+16:22:24 [INFO] ch3_training —   Epoch  50/55 | TF=0.01 | loss=0.2919 (inc=0.2693, pos=0.0751) | val_ADE=0.2272 nm | lr=1.25e-04
+16:24:26 [INFO] ch3_training —   Epoch  51/55 | TF=0.00 | loss=0.2929 (inc=0.2701, pos=0.0759) | val_ADE=0.2284 nm | lr=6.25e-05
+16:26:28 [INFO] ch3_training —   Epoch  52/55 | TF=0.00 | loss=0.2930 (inc=0.2702, pos=0.0760) | val_ADE=0.2271 nm | lr=6.25e-05
+16:28:24 [INFO] ch3_training —   Epoch  53/55 | TF=0.00 | loss=0.2923 (inc=0.2695, pos=0.0759) | val_ADE=0.2262 nm | lr=6.25e-05
+16:30:27 [INFO] ch3_training —   Epoch  54/55 | TF=0.00 | loss=0.2921 (inc=0.2695, pos=0.0754) | val_ADE=0.2270 nm | lr=6.25e-05
+16:32:29 [INFO] ch3_training —   Epoch  55/55 | TF=0.00 | loss=0.2919 (inc=0.2692, pos=0.0757) | val_ADE=0.2270 nm | lr=6.25e-05
+16:32:29 [INFO] ch3_training — [Train] global_baseline 完成 | 最优 val_ADE=0.2262 nm @ epoch 53
+16:33:09 [INFO] ch3_training — [Transfer] 使用 global_baseline checkpoint 初始化小簇（d_h=128）
+16:33:09 [INFO] ch3_training — 
+────────────────────────────────────────────────────────────
+16:33:09 [INFO] ch3_training — [步骤 17] 分簇专家模型训练开始
+16:33:09 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C0_F0 | n_train=130 | d_h=128 | batch=64 | epochs=90 | early_stop=20
+════════════════════════════════════════════════════════════
+16:33:11 [INFO] ch3_training — [Dataset] 过滤离群轨迹 7 条（tier='outlier'）
+16:33:11 [INFO] ch3_training — [Transfer] C0_F0 从 global_baseline 加载兼容参数 21/21
+16:34:12 [INFO] ch3_training — [Sanity] C0_F0 随机初始化模型 ADE = 0.7865 nm
+16:35:05 [INFO] ch3_training —   Epoch   1/90 | TF=1.00 | loss=0.6969 (inc=0.6563, pos=0.1354) | val_ADE=0.5521 nm | lr=5.00e-04
+16:35:10 [INFO] ch3_training —   Epoch   2/90 | TF=0.95 | loss=0.4761 (inc=0.4558, pos=0.0679) | val_ADE=0.5603 nm | lr=5.00e-04
+16:35:15 [INFO] ch3_training —   Epoch   3/90 | TF=0.90 | loss=0.4510 (inc=0.4336, pos=0.0577) | val_ADE=0.5358 nm | lr=5.00e-04
+16:35:21 [INFO] ch3_training —   Epoch   4/90 | TF=0.85 | loss=0.4433 (inc=0.4276, pos=0.0522) | val_ADE=0.5631 nm | lr=5.00e-04
+16:35:26 [INFO] ch3_training —   Epoch   5/90 | TF=0.80 | loss=0.4582 (inc=0.4425, pos=0.0524) | val_ADE=0.5316 nm | lr=5.00e-04
+16:35:31 [INFO] ch3_training —   Epoch   6/90 | TF=0.75 | loss=0.4497 (inc=0.4351, pos=0.0485) | val_ADE=0.5372 nm | lr=5.00e-04
+16:35:36 [INFO] ch3_training —   Epoch   7/90 | TF=0.70 | loss=0.4516 (inc=0.4374, pos=0.0473) | val_ADE=0.5424 nm | lr=5.00e-04
+16:35:41 [INFO] ch3_training —   Epoch   8/90 | TF=0.65 | loss=0.4661 (inc=0.4512, pos=0.0497) | val_ADE=0.5491 nm | lr=5.00e-04
+16:35:46 [INFO] ch3_training —   Epoch   9/90 | TF=0.60 | loss=0.4805 (inc=0.4655, pos=0.0502) | val_ADE=0.5817 nm | lr=5.00e-04
+16:35:51 [INFO] ch3_training —   Epoch  10/90 | TF=0.55 | loss=0.5037 (inc=0.4879, pos=0.0526) | val_ADE=0.5612 nm | lr=5.00e-04
+16:35:56 [INFO] ch3_training —   Epoch  11/90 | TF=0.50 | loss=0.5076 (inc=0.4920, pos=0.0520) | val_ADE=0.5554 nm | lr=2.50e-04
+16:36:01 [INFO] ch3_training —   Epoch  12/90 | TF=0.49 | loss=0.4923 (inc=0.4774, pos=0.0498) | val_ADE=0.5580 nm | lr=2.50e-04
+16:36:06 [INFO] ch3_training —   Epoch  13/90 | TF=0.47 | loss=0.5040 (inc=0.4885, pos=0.0516) | val_ADE=0.5540 nm | lr=2.50e-04
+16:36:11 [INFO] ch3_training —   Epoch  14/90 | TF=0.46 | loss=0.4987 (inc=0.4834, pos=0.0509) | val_ADE=0.5561 nm | lr=2.50e-04
+16:36:16 [INFO] ch3_training —   Epoch  15/90 | TF=0.45 | loss=0.5018 (inc=0.4866, pos=0.0508) | val_ADE=0.5499 nm | lr=2.50e-04
+16:36:21 [INFO] ch3_training —   Epoch  16/90 | TF=0.44 | loss=0.5072 (inc=0.4906, pos=0.0555) | val_ADE=0.5486 nm | lr=1.25e-04
+16:36:26 [INFO] ch3_training —   Epoch  17/90 | TF=0.42 | loss=0.5056 (inc=0.4891, pos=0.0550) | val_ADE=0.5478 nm | lr=1.25e-04
+16:36:31 [INFO] ch3_training —   Epoch  18/90 | TF=0.41 | loss=0.5099 (inc=0.4934, pos=0.0548) | val_ADE=0.5388 nm | lr=1.25e-04
+16:36:36 [INFO] ch3_training —   Epoch  19/90 | TF=0.40 | loss=0.5096 (inc=0.4939, pos=0.0521) | val_ADE=0.5612 nm | lr=1.25e-04
+16:36:41 [INFO] ch3_training —   Epoch  20/90 | TF=0.39 | loss=0.5176 (inc=0.5010, pos=0.0554) | val_ADE=0.5496 nm | lr=1.25e-04
+16:36:46 [INFO] ch3_training —   Epoch  21/90 | TF=0.38 | loss=0.5111 (inc=0.4942, pos=0.0563) | val_ADE=0.5456 nm | lr=6.25e-05
+16:36:51 [INFO] ch3_training —   Epoch  22/90 | TF=0.36 | loss=0.5148 (inc=0.4977, pos=0.0570) | val_ADE=0.5581 nm | lr=6.25e-05
+16:36:56 [INFO] ch3_training —   Epoch  23/90 | TF=0.35 | loss=0.5097 (inc=0.4935, pos=0.0542) | val_ADE=0.5516 nm | lr=6.25e-05
+16:37:02 [INFO] ch3_training —   Epoch  24/90 | TF=0.34 | loss=0.5390 (inc=0.5204, pos=0.0618) | val_ADE=0.5610 nm | lr=6.25e-05
+16:37:07 [INFO] ch3_training —   Epoch  25/90 | TF=0.32 | loss=0.5442 (inc=0.5251, pos=0.0636) | val_ADE=0.5614 nm | lr=6.25e-05
+16:37:07 [INFO] ch3_training — [EarlyStop] C0_F0 连续 20 个 epoch 无改善，在 epoch 25 停止（最优 epoch=5）
+16:37:07 [INFO] ch3_training — [Train] C0_F0 完成 | 最优 val_ADE=0.5316 nm @ epoch 5
+16:37:47 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C1_F0 | n_train=1739 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+16:38:12 [INFO] ch3_training — [Dataset] 过滤离群轨迹 87 条（tier='outlier'）
+16:39:09 [INFO] ch3_training — [Sanity] C1_F0 随机初始化模型 ADE = 0.9877 nm
+16:40:39 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=0.3123 (inc=0.2968, pos=0.0518) | val_ADE=0.3040 nm | lr=5.00e-04
+16:41:19 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.2096 (inc=0.2011, pos=0.0282) | val_ADE=0.3092 nm | lr=5.00e-04
+16:41:58 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.2031 (inc=0.1950, pos=0.0269) | val_ADE=0.3100 nm | lr=5.00e-04
+16:42:39 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.2059 (inc=0.1978, pos=0.0272) | val_ADE=0.2690 nm | lr=5.00e-04
+16:43:18 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.2084 (inc=0.2001, pos=0.0277) | val_ADE=0.2770 nm | lr=5.00e-04
+16:43:58 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.2163 (inc=0.2076, pos=0.0290) | val_ADE=0.2472 nm | lr=5.00e-04
+16:44:39 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.2230 (inc=0.2139, pos=0.0302) | val_ADE=0.2585 nm | lr=5.00e-04
+16:45:20 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.2310 (inc=0.2213, pos=0.0324) | val_ADE=0.2363 nm | lr=5.00e-04
+16:46:00 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.2416 (inc=0.2312, pos=0.0349) | val_ADE=0.2330 nm | lr=5.00e-04
+16:46:41 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.2503 (inc=0.2390, pos=0.0375) | val_ADE=0.2236 nm | lr=5.00e-04
+16:47:25 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.2623 (inc=0.2497, pos=0.0418) | val_ADE=0.2251 nm | lr=5.00e-04
+16:48:05 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.2639 (inc=0.2514, pos=0.0417) | val_ADE=0.2318 nm | lr=5.00e-04
+16:48:45 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.2678 (inc=0.2549, pos=0.0432) | val_ADE=0.2259 nm | lr=5.00e-04
+16:49:26 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.2674 (inc=0.2544, pos=0.0433) | val_ADE=0.2240 nm | lr=5.00e-04
+16:50:07 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.2701 (inc=0.2569, pos=0.0439) | val_ADE=0.2269 nm | lr=5.00e-04
+16:50:48 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.2672 (inc=0.2544, pos=0.0427) | val_ADE=0.2155 nm | lr=2.50e-04
+16:51:32 [INFO] ch3_training —   Epoch  17/55 | TF=0.42 | loss=0.2686 (inc=0.2555, pos=0.0437) | val_ADE=0.2261 nm | lr=2.50e-04
+16:52:13 [INFO] ch3_training —   Epoch  18/55 | TF=0.41 | loss=0.2719 (inc=0.2586, pos=0.0445) | val_ADE=0.2148 nm | lr=2.50e-04
+16:52:55 [INFO] ch3_training —   Epoch  19/55 | TF=0.40 | loss=0.2730 (inc=0.2596, pos=0.0448) | val_ADE=0.2142 nm | lr=2.50e-04
+16:53:37 [INFO] ch3_training —   Epoch  20/55 | TF=0.39 | loss=0.2770 (inc=0.2630, pos=0.0467) | val_ADE=0.2145 nm | lr=2.50e-04
+16:54:17 [INFO] ch3_training —   Epoch  21/55 | TF=0.38 | loss=0.2811 (inc=0.2666, pos=0.0483) | val_ADE=0.2136 nm | lr=2.50e-04
+16:54:58 [INFO] ch3_training —   Epoch  22/55 | TF=0.36 | loss=0.2845 (inc=0.2695, pos=0.0499) | val_ADE=0.2147 nm | lr=2.50e-04
+16:55:39 [INFO] ch3_training —   Epoch  23/55 | TF=0.35 | loss=0.2879 (inc=0.2725, pos=0.0512) | val_ADE=0.2155 nm | lr=2.50e-04
+16:56:21 [INFO] ch3_training —   Epoch  24/55 | TF=0.34 | loss=0.2896 (inc=0.2742, pos=0.0513) | val_ADE=0.2153 nm | lr=2.50e-04
+16:57:03 [INFO] ch3_training —   Epoch  25/55 | TF=0.32 | loss=0.2946 (inc=0.2786, pos=0.0536) | val_ADE=0.2167 nm | lr=2.50e-04
+16:57:45 [INFO] ch3_training —   Epoch  26/55 | TF=0.31 | loss=0.2998 (inc=0.2830, pos=0.0559) | val_ADE=0.2173 nm | lr=2.50e-04
+16:58:29 [INFO] ch3_training —   Epoch  27/55 | TF=0.30 | loss=0.2967 (inc=0.2803, pos=0.0546) | val_ADE=0.2135 nm | lr=1.25e-04
+16:59:14 [INFO] ch3_training —   Epoch  28/55 | TF=0.29 | loss=0.3014 (inc=0.2843, pos=0.0570) | val_ADE=0.2120 nm | lr=1.25e-04
+16:59:59 [INFO] ch3_training —   Epoch  29/55 | TF=0.28 | loss=0.3028 (inc=0.2857, pos=0.0570) | val_ADE=0.2113 nm | lr=1.25e-04
+17:00:45 [INFO] ch3_training —   Epoch  30/55 | TF=0.26 | loss=0.3085 (inc=0.2906, pos=0.0597) | val_ADE=0.2118 nm | lr=1.25e-04
+17:01:27 [INFO] ch3_training —   Epoch  31/55 | TF=0.25 | loss=0.3116 (inc=0.2933, pos=0.0610) | val_ADE=0.2132 nm | lr=1.25e-04
+17:02:08 [INFO] ch3_training —   Epoch  32/55 | TF=0.24 | loss=0.3150 (inc=0.2963, pos=0.0623) | val_ADE=0.2124 nm | lr=1.25e-04
+17:02:50 [INFO] ch3_training —   Epoch  33/55 | TF=0.22 | loss=0.3187 (inc=0.2993, pos=0.0647) | val_ADE=0.2121 nm | lr=1.25e-04
+17:03:33 [INFO] ch3_training —   Epoch  34/55 | TF=0.21 | loss=0.3222 (inc=0.3023, pos=0.0665) | val_ADE=0.2137 nm | lr=1.25e-04
+17:04:16 [INFO] ch3_training —   Epoch  35/55 | TF=0.20 | loss=0.3250 (inc=0.3046, pos=0.0680) | val_ADE=0.2106 nm | lr=6.25e-05
+17:05:00 [INFO] ch3_training —   Epoch  36/55 | TF=0.19 | loss=0.3291 (inc=0.3082, pos=0.0697) | val_ADE=0.2131 nm | lr=6.25e-05
+17:05:41 [INFO] ch3_training —   Epoch  37/55 | TF=0.17 | loss=0.3311 (inc=0.3101, pos=0.0700) | val_ADE=0.2131 nm | lr=6.25e-05
+17:06:23 [INFO] ch3_training —   Epoch  38/55 | TF=0.16 | loss=0.3361 (inc=0.3140, pos=0.0737) | val_ADE=0.2135 nm | lr=6.25e-05
+17:07:06 [INFO] ch3_training —   Epoch  39/55 | TF=0.15 | loss=0.3423 (inc=0.3192, pos=0.0770) | val_ADE=0.2118 nm | lr=6.25e-05
+17:07:49 [INFO] ch3_training —   Epoch  40/55 | TF=0.14 | loss=0.3477 (inc=0.3240, pos=0.0790) | val_ADE=0.2122 nm | lr=6.25e-05
+17:08:32 [INFO] ch3_training —   Epoch  41/55 | TF=0.12 | loss=0.3516 (inc=0.3272, pos=0.0814) | val_ADE=0.2115 nm | lr=3.13e-05
+17:09:17 [INFO] ch3_training —   Epoch  42/55 | TF=0.11 | loss=0.3551 (inc=0.3299, pos=0.0840) | val_ADE=0.2110 nm | lr=3.13e-05
+17:10:02 [INFO] ch3_training —   Epoch  43/55 | TF=0.10 | loss=0.3620 (inc=0.3357, pos=0.0879) | val_ADE=0.2103 nm | lr=3.13e-05
+17:10:45 [INFO] ch3_training —   Epoch  44/55 | TF=0.09 | loss=0.3667 (inc=0.3400, pos=0.0890) | val_ADE=0.2128 nm | lr=3.13e-05
+17:11:25 [INFO] ch3_training —   Epoch  45/55 | TF=0.07 | loss=0.3724 (inc=0.3445, pos=0.0930) | val_ADE=0.2108 nm | lr=3.13e-05
+17:12:07 [INFO] ch3_training —   Epoch  46/55 | TF=0.06 | loss=0.3808 (inc=0.3516, pos=0.0973) | val_ADE=0.2116 nm | lr=3.13e-05
+17:12:50 [INFO] ch3_training —   Epoch  47/55 | TF=0.05 | loss=0.3819 (inc=0.3523, pos=0.0987) | val_ADE=0.2130 nm | lr=3.13e-05
+17:13:33 [INFO] ch3_training —   Epoch  48/55 | TF=0.04 | loss=0.3896 (inc=0.3589, pos=0.1023) | val_ADE=0.2116 nm | lr=3.13e-05
+17:14:15 [INFO] ch3_training —   Epoch  49/55 | TF=0.02 | loss=0.3959 (inc=0.3641, pos=0.1061) | val_ADE=0.2103 nm | lr=1.56e-05
+17:14:58 [INFO] ch3_training —   Epoch  50/55 | TF=0.01 | loss=0.4030 (inc=0.3699, pos=0.1103) | val_ADE=0.2120 nm | lr=1.56e-05
+17:15:41 [INFO] ch3_training —   Epoch  51/55 | TF=0.00 | loss=0.4103 (inc=0.3760, pos=0.1145) | val_ADE=0.2107 nm | lr=1.56e-05
+17:16:24 [INFO] ch3_training —   Epoch  52/55 | TF=0.00 | loss=0.4083 (inc=0.3742, pos=0.1137) | val_ADE=0.2108 nm | lr=1.56e-05
+17:17:08 [INFO] ch3_training —   Epoch  53/55 | TF=0.00 | loss=0.4097 (inc=0.3753, pos=0.1147) | val_ADE=0.2122 nm | lr=1.56e-05
+17:17:51 [INFO] ch3_training —   Epoch  54/55 | TF=0.00 | loss=0.4091 (inc=0.3748, pos=0.1143) | val_ADE=0.2128 nm | lr=1.56e-05
+17:18:34 [INFO] ch3_training —   Epoch  55/55 | TF=0.00 | loss=0.4076 (inc=0.3736, pos=0.1133) | val_ADE=0.2119 nm | lr=7.81e-06
+17:18:34 [INFO] ch3_training — [Train] C1_F0 完成 | 最优 val_ADE=0.2103 nm @ epoch 49
+17:19:14 [INFO] ch3_training — [Train] C1_F1 轨迹数 7 < 30，退化到粗簇通用模型，跳过专属训练
+17:19:14 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C2_F0 | n_train=1163 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+17:19:32 [INFO] ch3_training — [Dataset] 过滤离群轨迹 59 条（tier='outlier'）
+17:20:32 [INFO] ch3_training — [Sanity] C2_F0 随机初始化模型 ADE = 1.8540 nm
+17:21:38 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=0.6133 (inc=0.5827, pos=0.1019) | val_ADE=1.0198 nm | lr=5.00e-04
+17:21:53 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.4462 (inc=0.4293, pos=0.0564) | val_ADE=1.1002 nm | lr=5.00e-04
+17:22:06 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.4334 (inc=0.4174, pos=0.0533) | val_ADE=1.0660 nm | lr=5.00e-04
+17:22:20 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.4330 (inc=0.4170, pos=0.0531) | val_ADE=1.0163 nm | lr=5.00e-04
+17:23:01 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.4346 (inc=0.4189, pos=0.0520) | val_ADE=1.0314 nm | lr=5.00e-04
+17:23:19 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.4463 (inc=0.4304, pos=0.0530) | val_ADE=1.2020 nm | lr=5.00e-04
+17:23:35 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.4593 (inc=0.4429, pos=0.0548) | val_ADE=1.2104 nm | lr=5.00e-04
+17:23:51 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.4661 (inc=0.4495, pos=0.0554) | val_ADE=1.2321 nm | lr=5.00e-04
+17:24:04 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.4817 (inc=0.4643, pos=0.0581) | val_ADE=1.1675 nm | lr=5.00e-04
+17:24:18 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.4863 (inc=0.4688, pos=0.0586) | val_ADE=1.1370 nm | lr=2.50e-04
+17:24:31 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.5022 (inc=0.4835, pos=0.0623) | val_ADE=1.0932 nm | lr=2.50e-04
+17:24:44 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.5031 (inc=0.4848, pos=0.0612) | val_ADE=1.2010 nm | lr=2.50e-04
+17:24:57 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.5080 (inc=0.4891, pos=0.0632) | val_ADE=1.2429 nm | lr=2.50e-04
+17:25:08 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.5098 (inc=0.4908, pos=0.0631) | val_ADE=1.1163 nm | lr=2.50e-04
+17:25:22 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.5083 (inc=0.4898, pos=0.0618) | val_ADE=1.2302 nm | lr=1.25e-04
+17:25:34 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.5116 (inc=0.4926, pos=0.0631) | val_ADE=1.1409 nm | lr=1.25e-04
+17:25:45 [INFO] ch3_training —   Epoch  17/55 | TF=0.42 | loss=0.5161 (inc=0.4963, pos=0.0660) | val_ADE=1.2015 nm | lr=1.25e-04
+17:25:58 [INFO] ch3_training —   Epoch  18/55 | TF=0.41 | loss=0.5231 (inc=0.5039, pos=0.0643) | val_ADE=1.2150 nm | lr=1.25e-04
+17:26:11 [INFO] ch3_training —   Epoch  19/55 | TF=0.40 | loss=0.5230 (inc=0.5033, pos=0.0659) | val_ADE=1.1965 nm | lr=1.25e-04
+17:26:11 [INFO] ch3_training — [EarlyStop] C2_F0 连续 15 个 epoch 无改善，在 epoch 19 停止（最优 epoch=4）
+17:26:11 [INFO] ch3_training — [Train] C2_F0 完成 | 最优 val_ADE=1.0163 nm @ epoch 4
+17:26:51 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C3_F0 | n_train=1449 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+17:27:11 [INFO] ch3_training — [Dataset] 过滤离群轨迹 73 条（tier='outlier'）
+17:28:24 [INFO] ch3_training — [Sanity] C3_F0 随机初始化模型 ADE = 1.3118 nm
+17:29:46 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=0.3360 (inc=0.3183, pos=0.0588) | val_ADE=0.5270 nm | lr=5.00e-04
+17:30:17 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.2349 (inc=0.2258, pos=0.0304) | val_ADE=0.4984 nm | lr=5.00e-04
+17:30:39 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.2211 (inc=0.2130, pos=0.0270) | val_ADE=0.5259 nm | lr=5.00e-04
+17:31:04 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.2209 (inc=0.2130, pos=0.0262) | val_ADE=0.4834 nm | lr=5.00e-04
+17:31:26 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.2214 (inc=0.2137, pos=0.0257) | val_ADE=0.4863 nm | lr=5.00e-04
+17:31:47 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.2249 (inc=0.2173, pos=0.0254) | val_ADE=0.4800 nm | lr=5.00e-04
+17:32:08 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.2316 (inc=0.2239, pos=0.0257) | val_ADE=0.4727 nm | lr=5.00e-04
+17:32:30 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.2365 (inc=0.2287, pos=0.0261) | val_ADE=0.4947 nm | lr=5.00e-04
+17:32:53 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.2437 (inc=0.2356, pos=0.0269) | val_ADE=0.5000 nm | lr=5.00e-04
+17:33:19 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.2521 (inc=0.2437, pos=0.0282) | val_ADE=0.4965 nm | lr=5.00e-04
+17:33:44 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.2579 (inc=0.2492, pos=0.0291) | val_ADE=0.5176 nm | lr=5.00e-04
+17:34:09 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.2598 (inc=0.2512, pos=0.0286) | val_ADE=0.5021 nm | lr=5.00e-04
+17:34:35 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.2557 (inc=0.2475, pos=0.0274) | val_ADE=0.4639 nm | lr=2.50e-04
+17:35:07 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.2582 (inc=0.2499, pos=0.0277) | val_ADE=0.4754 nm | lr=2.50e-04
+17:35:33 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.2567 (inc=0.2485, pos=0.0272) | val_ADE=0.4729 nm | lr=2.50e-04
+17:35:58 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.2608 (inc=0.2524, pos=0.0279) | val_ADE=0.4668 nm | lr=2.50e-04
+17:36:21 [INFO] ch3_training —   Epoch  17/55 | TF=0.42 | loss=0.2594 (inc=0.2511, pos=0.0278) | val_ADE=0.4618 nm | lr=2.50e-04
+17:36:48 [INFO] ch3_training —   Epoch  18/55 | TF=0.41 | loss=0.2632 (inc=0.2547, pos=0.0283) | val_ADE=0.4767 nm | lr=2.50e-04
+17:37:11 [INFO] ch3_training —   Epoch  19/55 | TF=0.40 | loss=0.2645 (inc=0.2559, pos=0.0285) | val_ADE=0.4917 nm | lr=2.50e-04
+17:37:35 [INFO] ch3_training —   Epoch  20/55 | TF=0.39 | loss=0.2632 (inc=0.2547, pos=0.0284) | val_ADE=0.4695 nm | lr=2.50e-04
+17:37:59 [INFO] ch3_training —   Epoch  21/55 | TF=0.38 | loss=0.2679 (inc=0.2591, pos=0.0292) | val_ADE=0.4774 nm | lr=2.50e-04
+17:38:23 [INFO] ch3_training —   Epoch  22/55 | TF=0.36 | loss=0.2695 (inc=0.2607, pos=0.0296) | val_ADE=0.4866 nm | lr=2.50e-04
+17:38:47 [INFO] ch3_training —   Epoch  23/55 | TF=0.35 | loss=0.2702 (inc=0.2613, pos=0.0296) | val_ADE=0.4832 nm | lr=1.25e-04
+17:39:10 [INFO] ch3_training —   Epoch  24/55 | TF=0.34 | loss=0.2690 (inc=0.2603, pos=0.0290) | val_ADE=0.4756 nm | lr=1.25e-04
+17:39:36 [INFO] ch3_training —   Epoch  25/55 | TF=0.32 | loss=0.2728 (inc=0.2638, pos=0.0302) | val_ADE=0.4812 nm | lr=1.25e-04
+17:40:00 [INFO] ch3_training —   Epoch  26/55 | TF=0.31 | loss=0.2740 (inc=0.2648, pos=0.0305) | val_ADE=0.4671 nm | lr=1.25e-04
+17:40:24 [INFO] ch3_training —   Epoch  27/55 | TF=0.30 | loss=0.2767 (inc=0.2674, pos=0.0311) | val_ADE=0.4799 nm | lr=1.25e-04
+17:40:49 [INFO] ch3_training —   Epoch  28/55 | TF=0.29 | loss=0.2738 (inc=0.2647, pos=0.0303) | val_ADE=0.4753 nm | lr=6.25e-05
+17:41:18 [INFO] ch3_training —   Epoch  29/55 | TF=0.28 | loss=0.2783 (inc=0.2689, pos=0.0313) | val_ADE=0.4760 nm | lr=6.25e-05
+17:41:49 [INFO] ch3_training —   Epoch  30/55 | TF=0.26 | loss=0.2819 (inc=0.2722, pos=0.0324) | val_ADE=0.4755 nm | lr=6.25e-05
+17:42:16 [INFO] ch3_training —   Epoch  31/55 | TF=0.25 | loss=0.2829 (inc=0.2730, pos=0.0328) | val_ADE=0.4753 nm | lr=6.25e-05
+17:42:41 [INFO] ch3_training —   Epoch  32/55 | TF=0.24 | loss=0.2852 (inc=0.2751, pos=0.0337) | val_ADE=0.4808 nm | lr=6.25e-05
+17:42:41 [INFO] ch3_training — [EarlyStop] C3_F0 连续 15 个 epoch 无改善，在 epoch 32 停止（最优 epoch=17）
+17:42:41 [INFO] ch3_training — [Train] C3_F0 完成 | 最优 val_ADE=0.4618 nm @ epoch 17
+17:43:22 [INFO] ch3_training — [Train] C3_F1 轨迹数 26 < 30，退化到粗簇通用模型，跳过专属训练
+17:43:22 [INFO] ch3_training — [Train] C3_F2 轨迹数 12 < 30，退化到粗簇通用模型，跳过专属训练
+17:43:22 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C4_F0 | n_train=344 | d_h=128 | batch=64 | epochs=90 | early_stop=20
+════════════════════════════════════════════════════════════
+17:43:27 [INFO] ch3_training — [Dataset] 过滤离群轨迹 18 条（tier='outlier'）
+17:43:27 [INFO] ch3_training — [Transfer] C4_F0 从 global_baseline 加载兼容参数 21/21
+17:44:24 [INFO] ch3_training — [Sanity] C4_F0 随机初始化模型 ADE = 0.8140 nm
+17:45:14 [INFO] ch3_training —   Epoch   1/90 | TF=1.00 | loss=0.5935 (inc=0.5503, pos=0.1441) | val_ADE=0.6458 nm | lr=5.00e-04
+17:45:17 [INFO] ch3_training —   Epoch   2/90 | TF=0.95 | loss=0.3944 (inc=0.3765, pos=0.0599) | val_ADE=0.5873 nm | lr=5.00e-04
+17:45:21 [INFO] ch3_training —   Epoch   3/90 | TF=0.90 | loss=0.3596 (inc=0.3443, pos=0.0509) | val_ADE=0.5616 nm | lr=5.00e-04
+17:45:24 [INFO] ch3_training —   Epoch   4/90 | TF=0.85 | loss=0.3608 (inc=0.3450, pos=0.0525) | val_ADE=0.5320 nm | lr=5.00e-04
+17:45:27 [INFO] ch3_training —   Epoch   5/90 | TF=0.80 | loss=0.3579 (inc=0.3421, pos=0.0526) | val_ADE=0.5295 nm | lr=5.00e-04
+17:45:31 [INFO] ch3_training —   Epoch   6/90 | TF=0.75 | loss=0.3675 (inc=0.3515, pos=0.0534) | val_ADE=0.5139 nm | lr=5.00e-04
+17:45:34 [INFO] ch3_training —   Epoch   7/90 | TF=0.70 | loss=0.3571 (inc=0.3406, pos=0.0550) | val_ADE=0.5135 nm | lr=5.00e-04
+17:45:37 [INFO] ch3_training —   Epoch   8/90 | TF=0.65 | loss=0.3875 (inc=0.3693, pos=0.0607) | val_ADE=0.4959 nm | lr=5.00e-04
+17:45:41 [INFO] ch3_training —   Epoch   9/90 | TF=0.60 | loss=0.3794 (inc=0.3621, pos=0.0577) | val_ADE=0.4971 nm | lr=5.00e-04
+17:45:44 [INFO] ch3_training —   Epoch  10/90 | TF=0.55 | loss=0.4096 (inc=0.3892, pos=0.0679) | val_ADE=0.4905 nm | lr=5.00e-04
+17:45:47 [INFO] ch3_training —   Epoch  11/90 | TF=0.50 | loss=0.4342 (inc=0.4118, pos=0.0749) | val_ADE=0.4805 nm | lr=5.00e-04
+17:45:50 [INFO] ch3_training —   Epoch  12/90 | TF=0.49 | loss=0.4128 (inc=0.3923, pos=0.0682) | val_ADE=0.4786 nm | lr=5.00e-04
+17:45:54 [INFO] ch3_training —   Epoch  13/90 | TF=0.47 | loss=0.4263 (inc=0.4034, pos=0.0762) | val_ADE=0.4908 nm | lr=5.00e-04
+17:45:57 [INFO] ch3_training —   Epoch  14/90 | TF=0.46 | loss=0.4089 (inc=0.3887, pos=0.0672) | val_ADE=0.5070 nm | lr=5.00e-04
+17:46:00 [INFO] ch3_training —   Epoch  15/90 | TF=0.45 | loss=0.4320 (inc=0.4080, pos=0.0800) | val_ADE=0.4667 nm | lr=5.00e-04
+17:46:03 [INFO] ch3_training —   Epoch  16/90 | TF=0.44 | loss=0.3932 (inc=0.3742, pos=0.0634) | val_ADE=0.4750 nm | lr=5.00e-04
+17:46:06 [INFO] ch3_training —   Epoch  17/90 | TF=0.42 | loss=0.4349 (inc=0.4118, pos=0.0769) | val_ADE=0.4627 nm | lr=5.00e-04
+17:46:10 [INFO] ch3_training —   Epoch  18/90 | TF=0.41 | loss=0.4292 (inc=0.4070, pos=0.0739) | val_ADE=0.4704 nm | lr=5.00e-04
+17:46:13 [INFO] ch3_training —   Epoch  19/90 | TF=0.40 | loss=0.4321 (inc=0.4083, pos=0.0793) | val_ADE=0.4674 nm | lr=5.00e-04
+17:46:16 [INFO] ch3_training —   Epoch  20/90 | TF=0.39 | loss=0.4296 (inc=0.4057, pos=0.0797) | val_ADE=0.4663 nm | lr=5.00e-04
+17:46:19 [INFO] ch3_training —   Epoch  21/90 | TF=0.38 | loss=0.4190 (inc=0.3972, pos=0.0725) | val_ADE=0.4631 nm | lr=5.00e-04
+17:46:23 [INFO] ch3_training —   Epoch  22/90 | TF=0.36 | loss=0.4295 (inc=0.4061, pos=0.0779) | val_ADE=0.4586 nm | lr=5.00e-04
+17:46:26 [INFO] ch3_training —   Epoch  23/90 | TF=0.35 | loss=0.4256 (inc=0.4014, pos=0.0807) | val_ADE=0.4789 nm | lr=5.00e-04
+17:46:29 [INFO] ch3_training —   Epoch  24/90 | TF=0.34 | loss=0.4273 (inc=0.4042, pos=0.0770) | val_ADE=0.4622 nm | lr=5.00e-04
+17:46:32 [INFO] ch3_training —   Epoch  25/90 | TF=0.32 | loss=0.4546 (inc=0.4280, pos=0.0885) | val_ADE=0.4517 nm | lr=5.00e-04
+17:46:36 [INFO] ch3_training —   Epoch  26/90 | TF=0.31 | loss=0.4181 (inc=0.3955, pos=0.0753) | val_ADE=0.4491 nm | lr=5.00e-04
+17:46:39 [INFO] ch3_training —   Epoch  27/90 | TF=0.30 | loss=0.4314 (inc=0.4080, pos=0.0780) | val_ADE=0.4531 nm | lr=5.00e-04
+17:46:42 [INFO] ch3_training —   Epoch  28/90 | TF=0.29 | loss=0.4245 (inc=0.4010, pos=0.0785) | val_ADE=0.4541 nm | lr=5.00e-04
+17:46:45 [INFO] ch3_training —   Epoch  29/90 | TF=0.28 | loss=0.4321 (inc=0.4086, pos=0.0782) | val_ADE=0.4520 nm | lr=5.00e-04
+17:46:48 [INFO] ch3_training —   Epoch  30/90 | TF=0.26 | loss=0.4214 (inc=0.3982, pos=0.0773) | val_ADE=0.4657 nm | lr=5.00e-04
+17:46:52 [INFO] ch3_training —   Epoch  31/90 | TF=0.25 | loss=0.4314 (inc=0.4064, pos=0.0834) | val_ADE=0.4493 nm | lr=5.00e-04
+17:46:55 [INFO] ch3_training —   Epoch  32/90 | TF=0.24 | loss=0.4379 (inc=0.4135, pos=0.0810) | val_ADE=0.4534 nm | lr=2.50e-04
+17:46:58 [INFO] ch3_training —   Epoch  33/90 | TF=0.22 | loss=0.4242 (inc=0.4006, pos=0.0789) | val_ADE=0.4537 nm | lr=2.50e-04
+17:47:01 [INFO] ch3_training —   Epoch  34/90 | TF=0.21 | loss=0.4334 (inc=0.4101, pos=0.0779) | val_ADE=0.4537 nm | lr=2.50e-04
+17:47:04 [INFO] ch3_training —   Epoch  35/90 | TF=0.20 | loss=0.4041 (inc=0.3818, pos=0.0744) | val_ADE=0.4498 nm | lr=2.50e-04
+17:47:08 [INFO] ch3_training —   Epoch  36/90 | TF=0.19 | loss=0.4214 (inc=0.3968, pos=0.0821) | val_ADE=0.4579 nm | lr=2.50e-04
+17:47:11 [INFO] ch3_training —   Epoch  37/90 | TF=0.17 | loss=0.4324 (inc=0.4068, pos=0.0853) | val_ADE=0.4569 nm | lr=1.25e-04
+17:47:14 [INFO] ch3_training —   Epoch  38/90 | TF=0.16 | loss=0.4379 (inc=0.4105, pos=0.0914) | val_ADE=0.4522 nm | lr=1.25e-04
+17:47:17 [INFO] ch3_training —   Epoch  39/90 | TF=0.15 | loss=0.4316 (inc=0.4059, pos=0.0856) | val_ADE=0.4604 nm | lr=1.25e-04
+17:47:20 [INFO] ch3_training —   Epoch  40/90 | TF=0.14 | loss=0.4363 (inc=0.4104, pos=0.0862) | val_ADE=0.4539 nm | lr=1.25e-04
+17:47:24 [INFO] ch3_training —   Epoch  41/90 | TF=0.12 | loss=0.4316 (inc=0.4067, pos=0.0830) | val_ADE=0.4533 nm | lr=1.25e-04
+17:47:27 [INFO] ch3_training —   Epoch  42/90 | TF=0.11 | loss=0.4311 (inc=0.4056, pos=0.0850) | val_ADE=0.4580 nm | lr=6.25e-05
+17:47:30 [INFO] ch3_training —   Epoch  43/90 | TF=0.10 | loss=0.4309 (inc=0.4057, pos=0.0839) | val_ADE=0.4569 nm | lr=6.25e-05
+17:47:33 [INFO] ch3_training —   Epoch  44/90 | TF=0.09 | loss=0.4440 (inc=0.4159, pos=0.0937) | val_ADE=0.4579 nm | lr=6.25e-05
+17:47:36 [INFO] ch3_training —   Epoch  45/90 | TF=0.07 | loss=0.4392 (inc=0.4129, pos=0.0876) | val_ADE=0.4571 nm | lr=6.25e-05
+17:47:39 [INFO] ch3_training —   Epoch  46/90 | TF=0.06 | loss=0.4551 (inc=0.4270, pos=0.0938) | val_ADE=0.4620 nm | lr=6.25e-05
+17:47:39 [INFO] ch3_training — [EarlyStop] C4_F0 连续 20 个 epoch 无改善，在 epoch 46 停止（最优 epoch=26）
+17:47:40 [INFO] ch3_training — [Train] C4_F0 完成 | 最优 val_ADE=0.4491 nm @ epoch 26
+17:48:20 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C4_F1 | n_train=178 | d_h=128 | batch=64 | epochs=90 | early_stop=20
+════════════════════════════════════════════════════════════
+17:48:22 [INFO] ch3_training — [Dataset] 过滤离群轨迹 9 条（tier='outlier'）
+17:48:22 [INFO] ch3_training — [Transfer] C4_F1 从 global_baseline 加载兼容参数 21/21
+17:49:25 [INFO] ch3_training — [Sanity] C4_F1 随机初始化模型 ADE = 0.6881 nm
+17:50:16 [INFO] ch3_training —   Epoch   1/90 | TF=1.00 | loss=0.7703 (inc=0.6900, pos=0.2675) | val_ADE=0.8467 nm | lr=5.00e-04
+17:50:19 [INFO] ch3_training —   Epoch   2/90 | TF=0.95 | loss=0.4441 (inc=0.4216, pos=0.0751) | val_ADE=0.7799 nm | lr=5.00e-04
+17:50:23 [INFO] ch3_training —   Epoch   3/90 | TF=0.90 | loss=0.3829 (inc=0.3669, pos=0.0534) | val_ADE=0.7278 nm | lr=5.00e-04
+17:50:27 [INFO] ch3_training —   Epoch   4/90 | TF=0.85 | loss=0.3733 (inc=0.3575, pos=0.0527) | val_ADE=0.7375 nm | lr=5.00e-04
+17:50:30 [INFO] ch3_training —   Epoch   5/90 | TF=0.80 | loss=0.3665 (inc=0.3514, pos=0.0502) | val_ADE=0.7171 nm | lr=5.00e-04
+17:50:34 [INFO] ch3_training —   Epoch   6/90 | TF=0.75 | loss=0.3606 (inc=0.3445, pos=0.0536) | val_ADE=0.6971 nm | lr=5.00e-04
+17:50:37 [INFO] ch3_training —   Epoch   7/90 | TF=0.70 | loss=0.3471 (inc=0.3329, pos=0.0473) | val_ADE=0.7285 nm | lr=5.00e-04
+17:50:41 [INFO] ch3_training —   Epoch   8/90 | TF=0.65 | loss=0.3928 (inc=0.3758, pos=0.0568) | val_ADE=0.7107 nm | lr=5.00e-04
+17:50:44 [INFO] ch3_training —   Epoch   9/90 | TF=0.60 | loss=0.3589 (inc=0.3431, pos=0.0524) | val_ADE=0.7302 nm | lr=5.00e-04
+17:50:48 [INFO] ch3_training —   Epoch  10/90 | TF=0.55 | loss=0.4101 (inc=0.3912, pos=0.0631) | val_ADE=0.7226 nm | lr=5.00e-04
+17:50:51 [INFO] ch3_training —   Epoch  11/90 | TF=0.50 | loss=0.3898 (inc=0.3717, pos=0.0606) | val_ADE=0.7070 nm | lr=5.00e-04
+17:50:54 [INFO] ch3_training —   Epoch  12/90 | TF=0.49 | loss=0.4056 (inc=0.3850, pos=0.0687) | val_ADE=0.7125 nm | lr=2.50e-04
+17:50:58 [INFO] ch3_training —   Epoch  13/90 | TF=0.47 | loss=0.4012 (inc=0.3806, pos=0.0689) | val_ADE=0.7257 nm | lr=2.50e-04
+17:51:01 [INFO] ch3_training —   Epoch  14/90 | TF=0.46 | loss=0.3850 (inc=0.3675, pos=0.0581) | val_ADE=0.7222 nm | lr=2.50e-04
+17:51:05 [INFO] ch3_training —   Epoch  15/90 | TF=0.45 | loss=0.4078 (inc=0.3881, pos=0.0657) | val_ADE=0.7233 nm | lr=2.50e-04
+17:51:08 [INFO] ch3_training —   Epoch  16/90 | TF=0.44 | loss=0.4295 (inc=0.4044, pos=0.0836) | val_ADE=0.7150 nm | lr=2.50e-04
+17:51:12 [INFO] ch3_training —   Epoch  17/90 | TF=0.42 | loss=0.4379 (inc=0.4133, pos=0.0820) | val_ADE=0.7089 nm | lr=1.25e-04
+17:51:15 [INFO] ch3_training —   Epoch  18/90 | TF=0.41 | loss=0.4005 (inc=0.3822, pos=0.0610) | val_ADE=0.7206 nm | lr=1.25e-04
+17:51:18 [INFO] ch3_training —   Epoch  19/90 | TF=0.40 | loss=0.4303 (inc=0.4097, pos=0.0685) | val_ADE=0.7231 nm | lr=1.25e-04
+17:51:22 [INFO] ch3_training —   Epoch  20/90 | TF=0.39 | loss=0.3931 (inc=0.3733, pos=0.0658) | val_ADE=0.7197 nm | lr=1.25e-04
+17:51:25 [INFO] ch3_training —   Epoch  21/90 | TF=0.38 | loss=0.3990 (inc=0.3807, pos=0.0611) | val_ADE=0.7202 nm | lr=1.25e-04
+17:51:29 [INFO] ch3_training —   Epoch  22/90 | TF=0.36 | loss=0.4387 (inc=0.4141, pos=0.0820) | val_ADE=0.7280 nm | lr=6.25e-05
+17:51:32 [INFO] ch3_training —   Epoch  23/90 | TF=0.35 | loss=0.4375 (inc=0.4125, pos=0.0832) | val_ADE=0.7272 nm | lr=6.25e-05
+17:51:36 [INFO] ch3_training —   Epoch  24/90 | TF=0.34 | loss=0.4885 (inc=0.4595, pos=0.0969) | val_ADE=0.7181 nm | lr=6.25e-05
+17:51:39 [INFO] ch3_training —   Epoch  25/90 | TF=0.32 | loss=0.4757 (inc=0.4477, pos=0.0931) | val_ADE=0.7248 nm | lr=6.25e-05
+17:51:42 [INFO] ch3_training —   Epoch  26/90 | TF=0.31 | loss=0.4278 (inc=0.4051, pos=0.0757) | val_ADE=0.7277 nm | lr=6.25e-05
+17:51:42 [INFO] ch3_training — [EarlyStop] C4_F1 连续 20 个 epoch 无改善，在 epoch 26 停止（最优 epoch=6）
+17:51:42 [INFO] ch3_training — [Train] C4_F1 完成 | 最优 val_ADE=0.6971 nm @ epoch 6
+17:52:22 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C5_F0 | n_train=649 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+17:52:32 [INFO] ch3_training — [Dataset] 过滤离群轨迹 33 条（tier='outlier'）
+17:53:29 [INFO] ch3_training — [Sanity] C5_F0 随机初始化模型 ADE = 1.2636 nm
+17:54:24 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=0.7314 (inc=0.6731, pos=0.1942) | val_ADE=0.8529 nm | lr=5.00e-04
+17:54:29 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.5444 (inc=0.5207, pos=0.0790) | val_ADE=0.8926 nm | lr=5.00e-04
+17:54:34 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.5072 (inc=0.4833, pos=0.0797) | val_ADE=0.9014 nm | lr=5.00e-04
+17:54:39 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.4768 (inc=0.4532, pos=0.0788) | val_ADE=0.9227 nm | lr=5.00e-04
+17:54:45 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.4499 (inc=0.4270, pos=0.0763) | val_ADE=0.9434 nm | lr=5.00e-04
+17:54:50 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.4508 (inc=0.4271, pos=0.0790) | val_ADE=1.0697 nm | lr=5.00e-04
+17:54:55 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.4492 (inc=0.4249, pos=0.0810) | val_ADE=1.0502 nm | lr=2.50e-04
+17:55:00 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.4431 (inc=0.4184, pos=0.0825) | val_ADE=1.0492 nm | lr=2.50e-04
+17:55:05 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.4774 (inc=0.4494, pos=0.0933) | val_ADE=1.0334 nm | lr=2.50e-04
+17:55:11 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.4727 (inc=0.4438, pos=0.0961) | val_ADE=0.9744 nm | lr=2.50e-04
+17:55:16 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.4937 (inc=0.4620, pos=0.1054) | val_ADE=0.9829 nm | lr=2.50e-04
+17:55:21 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.4709 (inc=0.4427, pos=0.0940) | val_ADE=1.0344 nm | lr=1.25e-04
+17:55:26 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.4835 (inc=0.4539, pos=0.0989) | val_ADE=0.9988 nm | lr=1.25e-04
+17:55:31 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.4992 (inc=0.4667, pos=0.1085) | val_ADE=0.9775 nm | lr=1.25e-04
+17:55:37 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.5046 (inc=0.4709, pos=0.1121) | val_ADE=1.0063 nm | lr=1.25e-04
+17:55:42 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.4975 (inc=0.4662, pos=0.1042) | val_ADE=0.9396 nm | lr=1.25e-04
+17:55:42 [INFO] ch3_training — [EarlyStop] C5_F0 连续 15 个 epoch 无改善，在 epoch 16 停止（最优 epoch=1）
+17:55:42 [INFO] ch3_training — [Train] C5_F0 完成 | 最优 val_ADE=0.8529 nm @ epoch 1
+17:56:22 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C5_F1 | n_train=254 | d_h=128 | batch=64 | epochs=90 | early_stop=20
+════════════════════════════════════════════════════════════
+17:56:26 [INFO] ch3_training — [Dataset] 过滤离群轨迹 13 条（tier='outlier'）
+17:56:26 [INFO] ch3_training — [Transfer] C5_F1 从 global_baseline 加载兼容参数 21/21
+17:56:43 [INFO] ch3_training — [Sanity] C5_F1 随机初始化模型 ADE = 0.4750 nm
+17:57:30 [INFO] ch3_training —   Epoch   1/90 | TF=1.00 | loss=0.2884 (inc=0.2678, pos=0.0685) | val_ADE=0.5330 nm | lr=5.00e-04
+17:57:32 [INFO] ch3_training —   Epoch   2/90 | TF=0.95 | loss=0.1994 (inc=0.1905, pos=0.0296) | val_ADE=0.5517 nm | lr=5.00e-04
+17:57:34 [INFO] ch3_training —   Epoch   3/90 | TF=0.90 | loss=0.1828 (inc=0.1748, pos=0.0267) | val_ADE=0.5779 nm | lr=5.00e-04
+17:57:35 [INFO] ch3_training —   Epoch   4/90 | TF=0.85 | loss=0.1829 (inc=0.1751, pos=0.0258) | val_ADE=0.5738 nm | lr=5.00e-04
+17:57:37 [INFO] ch3_training —   Epoch   5/90 | TF=0.80 | loss=0.1866 (inc=0.1786, pos=0.0266) | val_ADE=0.5505 nm | lr=5.00e-04
+17:57:38 [INFO] ch3_training —   Epoch   6/90 | TF=0.75 | loss=0.1849 (inc=0.1773, pos=0.0252) | val_ADE=0.5626 nm | lr=5.00e-04
+17:57:40 [INFO] ch3_training —   Epoch   7/90 | TF=0.70 | loss=0.1853 (inc=0.1779, pos=0.0248) | val_ADE=0.5884 nm | lr=2.50e-04
+17:57:41 [INFO] ch3_training —   Epoch   8/90 | TF=0.65 | loss=0.1904 (inc=0.1825, pos=0.0264) | val_ADE=0.5829 nm | lr=2.50e-04
+17:57:43 [INFO] ch3_training —   Epoch   9/90 | TF=0.60 | loss=0.1980 (inc=0.1898, pos=0.0274) | val_ADE=0.5776 nm | lr=2.50e-04
+17:57:45 [INFO] ch3_training —   Epoch  10/90 | TF=0.55 | loss=0.2071 (inc=0.1978, pos=0.0309) | val_ADE=0.5838 nm | lr=2.50e-04
+17:57:46 [INFO] ch3_training —   Epoch  11/90 | TF=0.50 | loss=0.2086 (inc=0.1993, pos=0.0312) | val_ADE=0.5981 nm | lr=2.50e-04
+17:57:48 [INFO] ch3_training —   Epoch  12/90 | TF=0.49 | loss=0.2007 (inc=0.1919, pos=0.0295) | val_ADE=0.6059 nm | lr=1.25e-04
+17:57:49 [INFO] ch3_training —   Epoch  13/90 | TF=0.47 | loss=0.2066 (inc=0.1976, pos=0.0300) | val_ADE=0.5861 nm | lr=1.25e-04
+17:57:51 [INFO] ch3_training —   Epoch  14/90 | TF=0.46 | loss=0.1963 (inc=0.1878, pos=0.0282) | val_ADE=0.5893 nm | lr=1.25e-04
+17:57:52 [INFO] ch3_training —   Epoch  15/90 | TF=0.45 | loss=0.2001 (inc=0.1916, pos=0.0283) | val_ADE=0.5944 nm | lr=1.25e-04
+17:57:54 [INFO] ch3_training —   Epoch  16/90 | TF=0.44 | loss=0.2082 (inc=0.1987, pos=0.0316) | val_ADE=0.6030 nm | lr=1.25e-04
+17:57:56 [INFO] ch3_training —   Epoch  17/90 | TF=0.42 | loss=0.2075 (inc=0.1985, pos=0.0301) | val_ADE=0.6013 nm | lr=6.25e-05
+17:57:57 [INFO] ch3_training —   Epoch  18/90 | TF=0.41 | loss=0.2080 (inc=0.1987, pos=0.0311) | val_ADE=0.6032 nm | lr=6.25e-05
+17:57:59 [INFO] ch3_training —   Epoch  19/90 | TF=0.40 | loss=0.2119 (inc=0.2025, pos=0.0313) | val_ADE=0.6099 nm | lr=6.25e-05
+17:58:00 [INFO] ch3_training —   Epoch  20/90 | TF=0.39 | loss=0.2051 (inc=0.1957, pos=0.0312) | val_ADE=0.5996 nm | lr=6.25e-05
+17:58:02 [INFO] ch3_training —   Epoch  21/90 | TF=0.38 | loss=0.2064 (inc=0.1971, pos=0.0310) | val_ADE=0.6018 nm | lr=6.25e-05
+17:58:02 [INFO] ch3_training — [EarlyStop] C5_F1 连续 20 个 epoch 无改善，在 epoch 21 停止（最优 epoch=1）
+17:58:02 [INFO] ch3_training — [Train] C5_F1 完成 | 最优 val_ADE=0.5330 nm @ epoch 1
+17:58:42 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C6_F0 | n_train=1298 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+17:59:01 [INFO] ch3_training — [Dataset] 过滤离群轨迹 65 条（tier='outlier'）
+17:59:50 [INFO] ch3_training — [Sanity] C6_F0 随机初始化模型 ADE = 0.5725 nm
+18:00:56 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=0.6258 (inc=0.5955, pos=0.1007) | val_ADE=0.3082 nm | lr=5.00e-04
+18:01:14 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.4395 (inc=0.4218, pos=0.0591) | val_ADE=0.2756 nm | lr=5.00e-04
+18:01:33 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.4274 (inc=0.4098, pos=0.0586) | val_ADE=0.2902 nm | lr=5.00e-04
+18:01:51 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.4297 (inc=0.4117, pos=0.0599) | val_ADE=0.2639 nm | lr=5.00e-04
+18:02:09 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.4398 (inc=0.4212, pos=0.0622) | val_ADE=0.2583 nm | lr=5.00e-04
+18:02:28 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.4574 (inc=0.4377, pos=0.0660) | val_ADE=0.2456 nm | lr=5.00e-04
+18:02:46 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.4801 (inc=0.4583, pos=0.0728) | val_ADE=0.2462 nm | lr=5.00e-04
+18:03:04 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.4979 (inc=0.4744, pos=0.0781) | val_ADE=0.2363 nm | lr=5.00e-04
+18:03:23 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.5273 (inc=0.5013, pos=0.0868) | val_ADE=0.2268 nm | lr=5.00e-04
+18:03:41 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.5515 (inc=0.5231, pos=0.0947) | val_ADE=0.2267 nm | lr=5.00e-04
+18:03:59 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.5686 (inc=0.5380, pos=0.1020) | val_ADE=0.2341 nm | lr=5.00e-04
+18:04:18 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.5714 (inc=0.5404, pos=0.1036) | val_ADE=0.2335 nm | lr=5.00e-04
+18:04:36 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.5855 (inc=0.5535, pos=0.1066) | val_ADE=0.2306 nm | lr=5.00e-04
+18:04:54 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.5883 (inc=0.5555, pos=0.1094) | val_ADE=0.2308 nm | lr=5.00e-04
+18:05:13 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.5872 (inc=0.5544, pos=0.1096) | val_ADE=0.2216 nm | lr=5.00e-04
+18:05:31 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.5970 (inc=0.5629, pos=0.1135) | val_ADE=0.2288 nm | lr=5.00e-04
+18:05:49 [INFO] ch3_training —   Epoch  17/55 | TF=0.42 | loss=0.6029 (inc=0.5685, pos=0.1147) | val_ADE=0.2148 nm | lr=5.00e-04
+18:06:07 [INFO] ch3_training —   Epoch  18/55 | TF=0.41 | loss=0.6019 (inc=0.5674, pos=0.1150) | val_ADE=0.2266 nm | lr=5.00e-04
+18:06:26 [INFO] ch3_training —   Epoch  19/55 | TF=0.40 | loss=0.6153 (inc=0.5792, pos=0.1203) | val_ADE=0.2233 nm | lr=5.00e-04
+18:06:44 [INFO] ch3_training —   Epoch  20/55 | TF=0.39 | loss=0.6207 (inc=0.5836, pos=0.1235) | val_ADE=0.2199 nm | lr=5.00e-04
+18:07:02 [INFO] ch3_training —   Epoch  21/55 | TF=0.38 | loss=0.6204 (inc=0.5839, pos=0.1219) | val_ADE=0.2134 nm | lr=5.00e-04
+18:07:21 [INFO] ch3_training —   Epoch  22/55 | TF=0.36 | loss=0.6328 (inc=0.5942, pos=0.1286) | val_ADE=0.2292 nm | lr=5.00e-04
+18:07:39 [INFO] ch3_training —   Epoch  23/55 | TF=0.35 | loss=0.6457 (inc=0.6054, pos=0.1345) | val_ADE=0.2162 nm | lr=5.00e-04
+18:07:57 [INFO] ch3_training —   Epoch  24/55 | TF=0.34 | loss=0.6490 (inc=0.6083, pos=0.1357) | val_ADE=0.2387 nm | lr=5.00e-04
+18:08:15 [INFO] ch3_training —   Epoch  25/55 | TF=0.32 | loss=0.6503 (inc=0.6094, pos=0.1363) | val_ADE=0.2241 nm | lr=5.00e-04
+18:08:33 [INFO] ch3_training —   Epoch  26/55 | TF=0.31 | loss=0.6637 (inc=0.6204, pos=0.1442) | val_ADE=0.2221 nm | lr=5.00e-04
+18:08:51 [INFO] ch3_training —   Epoch  27/55 | TF=0.30 | loss=0.6451 (inc=0.6049, pos=0.1342) | val_ADE=0.2247 nm | lr=2.50e-04
+18:09:09 [INFO] ch3_training —   Epoch  28/55 | TF=0.29 | loss=0.6596 (inc=0.6168, pos=0.1426) | val_ADE=0.2251 nm | lr=2.50e-04
+18:09:27 [INFO] ch3_training —   Epoch  29/55 | TF=0.28 | loss=0.6614 (inc=0.6187, pos=0.1425) | val_ADE=0.2215 nm | lr=2.50e-04
+18:09:46 [INFO] ch3_training —   Epoch  30/55 | TF=0.26 | loss=0.6719 (inc=0.6279, pos=0.1464) | val_ADE=0.2288 nm | lr=2.50e-04
+18:10:04 [INFO] ch3_training —   Epoch  31/55 | TF=0.25 | loss=0.6664 (inc=0.6231, pos=0.1442) | val_ADE=0.2289 nm | lr=2.50e-04
+18:10:22 [INFO] ch3_training —   Epoch  32/55 | TF=0.24 | loss=0.6765 (inc=0.6317, pos=0.1493) | val_ADE=0.2310 nm | lr=1.25e-04
+18:10:40 [INFO] ch3_training —   Epoch  33/55 | TF=0.22 | loss=0.6973 (inc=0.6495, pos=0.1591) | val_ADE=0.2196 nm | lr=1.25e-04
+18:10:58 [INFO] ch3_training —   Epoch  34/55 | TF=0.21 | loss=0.6834 (inc=0.6370, pos=0.1546) | val_ADE=0.2253 nm | lr=1.25e-04
+18:11:16 [INFO] ch3_training —   Epoch  35/55 | TF=0.20 | loss=0.7043 (inc=0.6548, pos=0.1652) | val_ADE=0.2280 nm | lr=1.25e-04
+18:11:35 [INFO] ch3_training —   Epoch  36/55 | TF=0.19 | loss=0.7106 (inc=0.6598, pos=0.1694) | val_ADE=0.2252 nm | lr=1.25e-04
+18:11:35 [INFO] ch3_training — [EarlyStop] C6_F0 连续 15 个 epoch 无改善，在 epoch 36 停止（最优 epoch=21）
+18:11:35 [INFO] ch3_training — [Train] C6_F0 完成 | 最优 val_ADE=0.2134 nm @ epoch 21
+18:12:15 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C0_global | n_train=142 | d_h=128 | batch=64 | epochs=90 | early_stop=20
+════════════════════════════════════════════════════════════
+18:13:17 [INFO] ch3_training — [Sanity] C0_global 随机初始化模型 ADE = 1.1029 nm
+18:14:08 [INFO] ch3_training —   Epoch   1/90 | TF=1.00 | loss=0.8985 (inc=0.8402, pos=0.1944) | val_ADE=0.5053 nm | lr=5.00e-04
+18:14:13 [INFO] ch3_training —   Epoch   2/90 | TF=0.95 | loss=0.6264 (inc=0.6007, pos=0.0855) | val_ADE=0.4455 nm | lr=5.00e-04
+18:14:19 [INFO] ch3_training —   Epoch   3/90 | TF=0.90 | loss=0.5751 (inc=0.5516, pos=0.0783) | val_ADE=0.4870 nm | lr=5.00e-04
+18:14:24 [INFO] ch3_training —   Epoch   4/90 | TF=0.85 | loss=0.5666 (inc=0.5443, pos=0.0741) | val_ADE=0.5115 nm | lr=5.00e-04
+18:14:30 [INFO] ch3_training —   Epoch   5/90 | TF=0.80 | loss=0.5554 (inc=0.5341, pos=0.0710) | val_ADE=0.4885 nm | lr=5.00e-04
+18:14:35 [INFO] ch3_training —   Epoch   6/90 | TF=0.75 | loss=0.5489 (inc=0.5281, pos=0.0696) | val_ADE=0.4714 nm | lr=5.00e-04
+18:14:40 [INFO] ch3_training —   Epoch   7/90 | TF=0.70 | loss=0.5545 (inc=0.5328, pos=0.0722) | val_ADE=0.4684 nm | lr=5.00e-04
+18:14:46 [INFO] ch3_training —   Epoch   8/90 | TF=0.65 | loss=0.5553 (inc=0.5344, pos=0.0697) | val_ADE=0.4754 nm | lr=2.50e-04
+18:14:52 [INFO] ch3_training —   Epoch   9/90 | TF=0.60 | loss=0.5793 (inc=0.5574, pos=0.0729) | val_ADE=0.4587 nm | lr=2.50e-04
+18:14:57 [INFO] ch3_training —   Epoch  10/90 | TF=0.55 | loss=0.6066 (inc=0.5834, pos=0.0773) | val_ADE=0.5188 nm | lr=2.50e-04
+18:15:03 [INFO] ch3_training —   Epoch  11/90 | TF=0.50 | loss=0.6133 (inc=0.5883, pos=0.0834) | val_ADE=0.4844 nm | lr=2.50e-04
+18:15:09 [INFO] ch3_training —   Epoch  12/90 | TF=0.49 | loss=0.6132 (inc=0.5893, pos=0.0796) | val_ADE=0.4775 nm | lr=2.50e-04
+18:15:14 [INFO] ch3_training —   Epoch  13/90 | TF=0.47 | loss=0.6094 (inc=0.5855, pos=0.0797) | val_ADE=0.5027 nm | lr=1.25e-04
+18:15:20 [INFO] ch3_training —   Epoch  14/90 | TF=0.46 | loss=0.6168 (inc=0.5926, pos=0.0805) | val_ADE=0.4545 nm | lr=1.25e-04
+18:15:25 [INFO] ch3_training —   Epoch  15/90 | TF=0.45 | loss=0.6181 (inc=0.5936, pos=0.0817) | val_ADE=0.4614 nm | lr=1.25e-04
+18:15:31 [INFO] ch3_training —   Epoch  16/90 | TF=0.44 | loss=0.6262 (inc=0.6010, pos=0.0840) | val_ADE=0.4887 nm | lr=1.25e-04
+18:15:36 [INFO] ch3_training —   Epoch  17/90 | TF=0.42 | loss=0.6196 (inc=0.5950, pos=0.0822) | val_ADE=0.5317 nm | lr=1.25e-04
+18:15:42 [INFO] ch3_training —   Epoch  18/90 | TF=0.41 | loss=0.6114 (inc=0.5879, pos=0.0782) | val_ADE=0.5225 nm | lr=6.25e-05
+18:15:47 [INFO] ch3_training —   Epoch  19/90 | TF=0.40 | loss=0.6420 (inc=0.6159, pos=0.0871) | val_ADE=0.4859 nm | lr=6.25e-05
+18:15:53 [INFO] ch3_training —   Epoch  20/90 | TF=0.39 | loss=0.6411 (inc=0.6151, pos=0.0869) | val_ADE=0.4919 nm | lr=6.25e-05
+18:15:59 [INFO] ch3_training —   Epoch  21/90 | TF=0.38 | loss=0.6329 (inc=0.6074, pos=0.0851) | val_ADE=0.4853 nm | lr=6.25e-05
+18:16:04 [INFO] ch3_training —   Epoch  22/90 | TF=0.36 | loss=0.6529 (inc=0.6256, pos=0.0911) | val_ADE=0.5095 nm | lr=6.25e-05
+18:16:04 [INFO] ch3_training — [EarlyStop] C0_global 连续 20 个 epoch 无改善，在 epoch 22 停止（最优 epoch=2）
+18:16:05 [INFO] ch3_training — [Train] C0_global 完成 | 最优 val_ADE=0.4455 nm @ epoch 2
+18:16:45 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C1_global | n_train=1855 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+18:18:23 [INFO] ch3_training — [Sanity] C1_global 随机初始化模型 ADE = 1.0500 nm
+18:20:03 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=0.2996 (inc=0.2848, pos=0.0494) | val_ADE=0.3599 nm | lr=5.00e-04
+18:20:53 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.2062 (inc=0.1980, pos=0.0275) | val_ADE=0.3456 nm | lr=5.00e-04
+18:21:45 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.2025 (inc=0.1945, pos=0.0267) | val_ADE=0.3478 nm | lr=5.00e-04
+18:22:37 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.2043 (inc=0.1962, pos=0.0269) | val_ADE=0.2968 nm | lr=5.00e-04
+18:23:30 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.2094 (inc=0.2011, pos=0.0277) | val_ADE=0.2874 nm | lr=5.00e-04
+18:24:24 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.2164 (inc=0.2076, pos=0.0292) | val_ADE=0.2751 nm | lr=5.00e-04
+18:25:19 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.2255 (inc=0.2162, pos=0.0310) | val_ADE=0.2860 nm | lr=5.00e-04
+18:26:15 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.2343 (inc=0.2242, pos=0.0334) | val_ADE=0.2639 nm | lr=5.00e-04
+18:27:08 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.2433 (inc=0.2326, pos=0.0357) | val_ADE=0.2669 nm | lr=5.00e-04
+18:28:04 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.2527 (inc=0.2413, pos=0.0380) | val_ADE=0.2818 nm | lr=5.00e-04
+18:28:59 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.2656 (inc=0.2528, pos=0.0429) | val_ADE=0.2543 nm | lr=5.00e-04
+18:29:55 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.2649 (inc=0.2521, pos=0.0425) | val_ADE=0.2529 nm | lr=5.00e-04
+18:30:48 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.2719 (inc=0.2585, pos=0.0449) | val_ADE=0.2534 nm | lr=5.00e-04
+18:31:41 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.2702 (inc=0.2568, pos=0.0447) | val_ADE=0.2534 nm | lr=5.00e-04
+18:32:38 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.2742 (inc=0.2606, pos=0.0455) | val_ADE=0.2390 nm | lr=5.00e-04
+18:33:36 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.2742 (inc=0.2606, pos=0.0454) | val_ADE=0.2454 nm | lr=5.00e-04
+18:34:30 [INFO] ch3_training —   Epoch  17/55 | TF=0.42 | loss=0.2796 (inc=0.2652, pos=0.0478) | val_ADE=0.2482 nm | lr=5.00e-04
+18:35:22 [INFO] ch3_training —   Epoch  18/55 | TF=0.41 | loss=0.2815 (inc=0.2672, pos=0.0477) | val_ADE=0.2467 nm | lr=5.00e-04
+18:36:16 [INFO] ch3_training —   Epoch  19/55 | TF=0.40 | loss=0.2799 (inc=0.2655, pos=0.0479) | val_ADE=0.2495 nm | lr=5.00e-04
+18:37:14 [INFO] ch3_training —   Epoch  20/55 | TF=0.39 | loss=0.2842 (inc=0.2693, pos=0.0494) | val_ADE=0.2412 nm | lr=5.00e-04
+18:38:06 [INFO] ch3_training —   Epoch  21/55 | TF=0.38 | loss=0.2851 (inc=0.2703, pos=0.0495) | val_ADE=0.2355 nm | lr=2.50e-04
+18:39:01 [INFO] ch3_training —   Epoch  22/55 | TF=0.36 | loss=0.2867 (inc=0.2717, pos=0.0501) | val_ADE=0.2366 nm | lr=2.50e-04
+18:39:56 [INFO] ch3_training —   Epoch  23/55 | TF=0.35 | loss=0.2893 (inc=0.2738, pos=0.0517) | val_ADE=0.2353 nm | lr=2.50e-04
+18:40:53 [INFO] ch3_training —   Epoch  24/55 | TF=0.34 | loss=0.2905 (inc=0.2749, pos=0.0520) | val_ADE=0.2409 nm | lr=2.50e-04
+18:41:52 [INFO] ch3_training —   Epoch  25/55 | TF=0.32 | loss=0.2926 (inc=0.2767, pos=0.0528) | val_ADE=0.2329 nm | lr=2.50e-04
+18:42:48 [INFO] ch3_training —   Epoch  26/55 | TF=0.31 | loss=0.3000 (inc=0.2833, pos=0.0558) | val_ADE=0.2363 nm | lr=2.50e-04
+18:43:46 [INFO] ch3_training —   Epoch  27/55 | TF=0.30 | loss=0.3028 (inc=0.2856, pos=0.0573) | val_ADE=0.2355 nm | lr=2.50e-04
+18:44:38 [INFO] ch3_training —   Epoch  28/55 | TF=0.29 | loss=0.3066 (inc=0.2890, pos=0.0586) | val_ADE=0.2397 nm | lr=2.50e-04
+18:45:31 [INFO] ch3_training —   Epoch  29/55 | TF=0.28 | loss=0.3122 (inc=0.2937, pos=0.0616) | val_ADE=0.2384 nm | lr=2.50e-04
+18:46:24 [INFO] ch3_training —   Epoch  30/55 | TF=0.26 | loss=0.3131 (inc=0.2948, pos=0.0610) | val_ADE=0.2365 nm | lr=2.50e-04
+18:47:14 [INFO] ch3_training —   Epoch  31/55 | TF=0.25 | loss=0.3125 (inc=0.2941, pos=0.0615) | val_ADE=0.2341 nm | lr=1.25e-04
+18:48:07 [INFO] ch3_training —   Epoch  32/55 | TF=0.24 | loss=0.3189 (inc=0.2996, pos=0.0641) | val_ADE=0.2371 nm | lr=1.25e-04
+18:49:01 [INFO] ch3_training —   Epoch  33/55 | TF=0.22 | loss=0.3200 (inc=0.3004, pos=0.0655) | val_ADE=0.2355 nm | lr=1.25e-04
+18:49:54 [INFO] ch3_training —   Epoch  34/55 | TF=0.21 | loss=0.3254 (inc=0.3053, pos=0.0672) | val_ADE=0.2333 nm | lr=1.25e-04
+18:50:50 [INFO] ch3_training —   Epoch  35/55 | TF=0.20 | loss=0.3291 (inc=0.3084, pos=0.0690) | val_ADE=0.2383 nm | lr=1.25e-04
+18:51:42 [INFO] ch3_training —   Epoch  36/55 | TF=0.19 | loss=0.3307 (inc=0.3096, pos=0.0704) | val_ADE=0.2351 nm | lr=6.25e-05
+18:52:34 [INFO] ch3_training —   Epoch  37/55 | TF=0.17 | loss=0.3362 (inc=0.3143, pos=0.0730) | val_ADE=0.2343 nm | lr=6.25e-05
+18:53:26 [INFO] ch3_training —   Epoch  38/55 | TF=0.16 | loss=0.3415 (inc=0.3187, pos=0.0758) | val_ADE=0.2371 nm | lr=6.25e-05
+18:54:19 [INFO] ch3_training —   Epoch  39/55 | TF=0.15 | loss=0.3451 (inc=0.3217, pos=0.0780) | val_ADE=0.2359 nm | lr=6.25e-05
+18:55:08 [INFO] ch3_training —   Epoch  40/55 | TF=0.14 | loss=0.3521 (inc=0.3279, pos=0.0807) | val_ADE=0.2362 nm | lr=6.25e-05
+18:55:08 [INFO] ch3_training — [EarlyStop] C1_global 连续 15 个 epoch 无改善，在 epoch 40 停止（最优 epoch=25）
+18:55:08 [INFO] ch3_training — [Train] C1_global 完成 | 最优 val_ADE=0.2329 nm @ epoch 25
+18:55:48 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C2_global | n_train=1172 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+18:56:58 [INFO] ch3_training — [Sanity] C2_global 随机初始化模型 ADE = 1.9160 nm
+18:58:00 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=0.6078 (inc=0.5774, pos=0.1012) | val_ADE=0.9879 nm | lr=5.00e-04
+18:58:14 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.4410 (inc=0.4240, pos=0.0566) | val_ADE=1.0418 nm | lr=5.00e-04
+18:58:28 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.4335 (inc=0.4171, pos=0.0549) | val_ADE=1.0949 nm | lr=5.00e-04
+18:58:42 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.4292 (inc=0.4134, pos=0.0524) | val_ADE=1.0760 nm | lr=5.00e-04
+18:58:56 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.4301 (inc=0.4144, pos=0.0523) | val_ADE=1.1975 nm | lr=5.00e-04
+18:59:11 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.4435 (inc=0.4275, pos=0.0534) | val_ADE=1.2613 nm | lr=5.00e-04
+18:59:25 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.4508 (inc=0.4349, pos=0.0529) | val_ADE=1.1843 nm | lr=2.50e-04
+18:59:39 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.4601 (inc=0.4438, pos=0.0543) | val_ADE=1.1509 nm | lr=2.50e-04
+18:59:53 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.4770 (inc=0.4602, pos=0.0562) | val_ADE=1.1858 nm | lr=2.50e-04
+19:00:08 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.4960 (inc=0.4776, pos=0.0613) | val_ADE=1.3028 nm | lr=2.50e-04
+19:00:22 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.5057 (inc=0.4869, pos=0.0627) | val_ADE=1.1602 nm | lr=2.50e-04
+19:00:36 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.5000 (inc=0.4819, pos=0.0606) | val_ADE=1.1905 nm | lr=1.25e-04
+19:00:50 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.5053 (inc=0.4863, pos=0.0634) | val_ADE=1.1362 nm | lr=1.25e-04
+19:01:04 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.5152 (inc=0.4958, pos=0.0647) | val_ADE=1.1745 nm | lr=1.25e-04
+19:01:18 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.5151 (inc=0.4954, pos=0.0656) | val_ADE=1.2662 nm | lr=1.25e-04
+19:01:31 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.5189 (inc=0.4984, pos=0.0684) | val_ADE=1.1863 nm | lr=1.25e-04
+19:01:31 [INFO] ch3_training — [EarlyStop] C2_global 连续 15 个 epoch 无改善，在 epoch 16 停止（最优 epoch=1）
+19:01:31 [INFO] ch3_training — [Train] C2_global 完成 | 最优 val_ADE=0.9879 nm @ epoch 1
+19:02:11 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C3_global | n_train=1692 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+19:03:35 [INFO] ch3_training — [Sanity] C3_global 随机初始化模型 ADE = 1.2893 nm
+19:04:54 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=0.3361 (inc=0.3190, pos=0.0568) | val_ADE=0.5115 nm | lr=5.00e-04
+19:05:24 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.2389 (inc=0.2297, pos=0.0308) | val_ADE=0.4743 nm | lr=5.00e-04
+19:05:53 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.2248 (inc=0.2165, pos=0.0277) | val_ADE=0.4960 nm | lr=5.00e-04
+19:06:23 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.2288 (inc=0.2206, pos=0.0273) | val_ADE=0.4473 nm | lr=5.00e-04
+19:06:53 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.2273 (inc=0.2194, pos=0.0262) | val_ADE=0.4813 nm | lr=5.00e-04
+19:07:22 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.2326 (inc=0.2245, pos=0.0269) | val_ADE=0.4312 nm | lr=5.00e-04
+19:07:52 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.2407 (inc=0.2325, pos=0.0274) | val_ADE=0.4882 nm | lr=5.00e-04
+19:08:22 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.2483 (inc=0.2399, pos=0.0282) | val_ADE=0.4416 nm | lr=5.00e-04
+19:08:51 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.2526 (inc=0.2440, pos=0.0287) | val_ADE=0.4601 nm | lr=5.00e-04
+19:09:17 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.2630 (inc=0.2540, pos=0.0303) | val_ADE=0.4479 nm | lr=5.00e-04
+19:09:45 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.2699 (inc=0.2602, pos=0.0323) | val_ADE=0.4290 nm | lr=5.00e-04
+19:10:14 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.2702 (inc=0.2606, pos=0.0319) | val_ADE=0.4213 nm | lr=5.00e-04
+19:10:42 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.2725 (inc=0.2628, pos=0.0323) | val_ADE=0.4236 nm | lr=5.00e-04
+19:11:10 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.2729 (inc=0.2632, pos=0.0321) | val_ADE=0.4280 nm | lr=5.00e-04
+19:11:42 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.2758 (inc=0.2661, pos=0.0325) | val_ADE=0.4348 nm | lr=5.00e-04
+19:12:09 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.2751 (inc=0.2652, pos=0.0329) | val_ADE=0.4120 nm | lr=5.00e-04
+19:12:38 [INFO] ch3_training —   Epoch  17/55 | TF=0.42 | loss=0.2776 (inc=0.2677, pos=0.0331) | val_ADE=0.4211 nm | lr=5.00e-04
+19:13:06 [INFO] ch3_training —   Epoch  18/55 | TF=0.41 | loss=0.2777 (inc=0.2677, pos=0.0333) | val_ADE=0.4412 nm | lr=5.00e-04
+19:13:32 [INFO] ch3_training —   Epoch  19/55 | TF=0.40 | loss=0.2805 (inc=0.2702, pos=0.0345) | val_ADE=0.4294 nm | lr=5.00e-04
+19:13:58 [INFO] ch3_training —   Epoch  20/55 | TF=0.39 | loss=0.2857 (inc=0.2750, pos=0.0356) | val_ADE=0.4064 nm | lr=5.00e-04
+19:14:23 [INFO] ch3_training —   Epoch  21/55 | TF=0.38 | loss=0.2865 (inc=0.2759, pos=0.0355) | val_ADE=0.4194 nm | lr=5.00e-04
+19:14:48 [INFO] ch3_training —   Epoch  22/55 | TF=0.36 | loss=0.2896 (inc=0.2787, pos=0.0362) | val_ADE=0.4203 nm | lr=5.00e-04
+19:15:15 [INFO] ch3_training —   Epoch  23/55 | TF=0.35 | loss=0.2896 (inc=0.2787, pos=0.0362) | val_ADE=0.4269 nm | lr=5.00e-04
+19:15:42 [INFO] ch3_training —   Epoch  24/55 | TF=0.34 | loss=0.2912 (inc=0.2802, pos=0.0368) | val_ADE=0.4215 nm | lr=5.00e-04
+19:16:13 [INFO] ch3_training —   Epoch  25/55 | TF=0.32 | loss=0.2930 (inc=0.2817, pos=0.0376) | val_ADE=0.3958 nm | lr=5.00e-04
+19:16:45 [INFO] ch3_training —   Epoch  26/55 | TF=0.31 | loss=0.2942 (inc=0.2829, pos=0.0376) | val_ADE=0.4410 nm | lr=5.00e-04
+19:17:19 [INFO] ch3_training —   Epoch  27/55 | TF=0.30 | loss=0.2983 (inc=0.2867, pos=0.0386) | val_ADE=0.4284 nm | lr=5.00e-04
+19:17:51 [INFO] ch3_training —   Epoch  28/55 | TF=0.29 | loss=0.2997 (inc=0.2880, pos=0.0392) | val_ADE=0.4209 nm | lr=5.00e-04
+19:18:27 [INFO] ch3_training —   Epoch  29/55 | TF=0.28 | loss=0.3001 (inc=0.2881, pos=0.0402) | val_ADE=0.4144 nm | lr=5.00e-04
+19:18:57 [INFO] ch3_training —   Epoch  30/55 | TF=0.26 | loss=0.3022 (inc=0.2901, pos=0.0404) | val_ADE=0.4101 nm | lr=5.00e-04
+19:19:30 [INFO] ch3_training —   Epoch  31/55 | TF=0.25 | loss=0.3016 (inc=0.2896, pos=0.0400) | val_ADE=0.4255 nm | lr=2.50e-04
+19:19:59 [INFO] ch3_training —   Epoch  32/55 | TF=0.24 | loss=0.2991 (inc=0.2873, pos=0.0393) | val_ADE=0.4148 nm | lr=2.50e-04
+19:20:28 [INFO] ch3_training —   Epoch  33/55 | TF=0.22 | loss=0.3063 (inc=0.2938, pos=0.0415) | val_ADE=0.4262 nm | lr=2.50e-04
+19:21:00 [INFO] ch3_training —   Epoch  34/55 | TF=0.21 | loss=0.3083 (inc=0.2956, pos=0.0421) | val_ADE=0.4134 nm | lr=2.50e-04
+19:21:30 [INFO] ch3_training —   Epoch  35/55 | TF=0.20 | loss=0.3104 (inc=0.2974, pos=0.0432) | val_ADE=0.4005 nm | lr=2.50e-04
+19:21:57 [INFO] ch3_training —   Epoch  36/55 | TF=0.19 | loss=0.3074 (inc=0.2948, pos=0.0418) | val_ADE=0.4004 nm | lr=1.25e-04
+19:22:26 [INFO] ch3_training —   Epoch  37/55 | TF=0.17 | loss=0.3103 (inc=0.2974, pos=0.0432) | val_ADE=0.4376 nm | lr=1.25e-04
+19:22:54 [INFO] ch3_training —   Epoch  38/55 | TF=0.16 | loss=0.3125 (inc=0.2993, pos=0.0441) | val_ADE=0.4204 nm | lr=1.25e-04
+19:23:21 [INFO] ch3_training —   Epoch  39/55 | TF=0.15 | loss=0.3155 (inc=0.3019, pos=0.0452) | val_ADE=0.4224 nm | lr=1.25e-04
+19:23:50 [INFO] ch3_training —   Epoch  40/55 | TF=0.14 | loss=0.3198 (inc=0.3058, pos=0.0467) | val_ADE=0.4090 nm | lr=1.25e-04
+19:23:50 [INFO] ch3_training — [EarlyStop] C3_global 连续 15 个 epoch 无改善，在 epoch 40 停止（最优 epoch=25）
+19:23:51 [INFO] ch3_training — [Train] C3_global 完成 | 最优 val_ADE=0.3958 nm @ epoch 25
+19:24:31 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C4_global | n_train=523 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+19:25:50 [INFO] ch3_training — [Sanity] C4_global 随机初始化模型 ADE = 1.5528 nm
+19:26:49 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=1.1099 (inc=0.9963, pos=0.3787) | val_ADE=0.6523 nm | lr=5.00e-04
+19:26:55 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.7228 (inc=0.6914, pos=0.1048) | val_ADE=0.5305 nm | lr=5.00e-04
+19:27:02 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.6737 (inc=0.6446, pos=0.0971) | val_ADE=0.5188 nm | lr=5.00e-04
+19:27:10 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.6574 (inc=0.6275, pos=0.0997) | val_ADE=0.4892 nm | lr=5.00e-04
+19:27:19 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.6423 (inc=0.6110, pos=0.1043) | val_ADE=0.5645 nm | lr=5.00e-04
+19:27:25 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.6423 (inc=0.6077, pos=0.1152) | val_ADE=0.5436 nm | lr=5.00e-04
+19:27:30 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.6109 (inc=0.5793, pos=0.1054) | val_ADE=0.4846 nm | lr=5.00e-04
+19:27:36 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.6390 (inc=0.6029, pos=0.1201) | val_ADE=0.4799 nm | lr=5.00e-04
+19:27:42 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.6422 (inc=0.6039, pos=0.1277) | val_ADE=0.5483 nm | lr=5.00e-04
+19:27:48 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.6593 (inc=0.6185, pos=0.1360) | val_ADE=0.5493 nm | lr=5.00e-04
+19:27:54 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.6681 (inc=0.6255, pos=0.1418) | val_ADE=0.5210 nm | lr=5.00e-04
+19:27:59 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.6629 (inc=0.6198, pos=0.1437) | val_ADE=0.5499 nm | lr=5.00e-04
+19:28:04 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.6247 (inc=0.5863, pos=0.1279) | val_ADE=0.5578 nm | lr=5.00e-04
+19:28:10 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.6490 (inc=0.6072, pos=0.1392) | val_ADE=0.5178 nm | lr=2.50e-04
+19:28:15 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.6450 (inc=0.6037, pos=0.1377) | val_ADE=0.4895 nm | lr=2.50e-04
+19:28:21 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.6466 (inc=0.6057, pos=0.1362) | val_ADE=0.4753 nm | lr=2.50e-04
+19:28:26 [INFO] ch3_training —   Epoch  17/55 | TF=0.42 | loss=0.6599 (inc=0.6164, pos=0.1449) | val_ADE=0.5077 nm | lr=2.50e-04
+19:28:32 [INFO] ch3_training —   Epoch  18/55 | TF=0.41 | loss=0.6785 (inc=0.6338, pos=0.1489) | val_ADE=0.4781 nm | lr=2.50e-04
+19:28:37 [INFO] ch3_training —   Epoch  19/55 | TF=0.40 | loss=0.6799 (inc=0.6317, pos=0.1608) | val_ADE=0.4923 nm | lr=2.50e-04
+19:28:42 [INFO] ch3_training —   Epoch  20/55 | TF=0.39 | loss=0.6546 (inc=0.6112, pos=0.1446) | val_ADE=0.5124 nm | lr=2.50e-04
+19:28:48 [INFO] ch3_training —   Epoch  21/55 | TF=0.38 | loss=0.6517 (inc=0.6072, pos=0.1483) | val_ADE=0.5025 nm | lr=2.50e-04
+19:28:53 [INFO] ch3_training —   Epoch  22/55 | TF=0.36 | loss=0.6620 (inc=0.6173, pos=0.1490) | val_ADE=0.4888 nm | lr=1.25e-04
+19:28:59 [INFO] ch3_training —   Epoch  23/55 | TF=0.35 | loss=0.6901 (inc=0.6403, pos=0.1661) | val_ADE=0.4775 nm | lr=1.25e-04
+19:29:04 [INFO] ch3_training —   Epoch  24/55 | TF=0.34 | loss=0.7046 (inc=0.6519, pos=0.1759) | val_ADE=0.4994 nm | lr=1.25e-04
+19:29:10 [INFO] ch3_training —   Epoch  25/55 | TF=0.32 | loss=0.6872 (inc=0.6380, pos=0.1639) | val_ADE=0.4923 nm | lr=1.25e-04
+19:29:16 [INFO] ch3_training —   Epoch  26/55 | TF=0.31 | loss=0.6774 (inc=0.6297, pos=0.1592) | val_ADE=0.4895 nm | lr=1.25e-04
+19:29:21 [INFO] ch3_training —   Epoch  27/55 | TF=0.30 | loss=0.6796 (inc=0.6302, pos=0.1646) | val_ADE=0.4855 nm | lr=6.25e-05
+19:29:27 [INFO] ch3_training —   Epoch  28/55 | TF=0.29 | loss=0.7052 (inc=0.6531, pos=0.1736) | val_ADE=0.4976 nm | lr=6.25e-05
+19:29:32 [INFO] ch3_training —   Epoch  29/55 | TF=0.28 | loss=0.6929 (inc=0.6423, pos=0.1685) | val_ADE=0.4842 nm | lr=6.25e-05
+19:29:38 [INFO] ch3_training —   Epoch  30/55 | TF=0.26 | loss=0.7258 (inc=0.6719, pos=0.1796) | val_ADE=0.4835 nm | lr=6.25e-05
+19:29:44 [INFO] ch3_training —   Epoch  31/55 | TF=0.25 | loss=0.7451 (inc=0.6868, pos=0.1945) | val_ADE=0.4851 nm | lr=6.25e-05
+19:29:44 [INFO] ch3_training — [EarlyStop] C4_global 连续 15 个 epoch 无改善，在 epoch 31 停止（最优 epoch=16）
+19:29:44 [INFO] ch3_training — [Train] C4_global 完成 | 最优 val_ADE=0.4753 nm @ epoch 16
+19:30:24 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C5_global | n_train=971 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+19:31:42 [INFO] ch3_training — [Sanity] C5_global 随机初始化模型 ADE = 1.2871 nm
+19:32:46 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=0.6173 (inc=0.5743, pos=0.1433) | val_ADE=0.7003 nm | lr=5.00e-04
+19:32:53 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.4630 (inc=0.4429, pos=0.0670) | val_ADE=0.7922 nm | lr=5.00e-04
+19:33:00 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.4100 (inc=0.3908, pos=0.0640) | val_ADE=0.8423 nm | lr=5.00e-04
+19:33:08 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.3786 (inc=0.3604, pos=0.0606) | val_ADE=0.8804 nm | lr=5.00e-04
+19:33:15 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.3734 (inc=0.3546, pos=0.0625) | val_ADE=0.9265 nm | lr=5.00e-04
+19:33:22 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.3677 (inc=0.3489, pos=0.0627) | val_ADE=0.8051 nm | lr=5.00e-04
+19:33:29 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.3698 (inc=0.3505, pos=0.0641) | val_ADE=0.8027 nm | lr=2.50e-04
+19:33:36 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.3721 (inc=0.3523, pos=0.0660) | val_ADE=0.8192 nm | lr=2.50e-04
+19:33:42 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.3991 (inc=0.3765, pos=0.0752) | val_ADE=0.8564 nm | lr=2.50e-04
+19:33:49 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.4022 (inc=0.3793, pos=0.0765) | val_ADE=0.7319 nm | lr=2.50e-04
+19:33:55 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.4380 (inc=0.4112, pos=0.0893) | val_ADE=0.7482 nm | lr=2.50e-04
+19:34:02 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.4312 (inc=0.4044, pos=0.0894) | val_ADE=0.7686 nm | lr=1.25e-04
+19:34:08 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.4237 (inc=0.3977, pos=0.0865) | val_ADE=0.7892 nm | lr=1.25e-04
+19:34:14 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.4322 (inc=0.4056, pos=0.0888) | val_ADE=0.7604 nm | lr=1.25e-04
+19:34:21 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.4266 (inc=0.3998, pos=0.0893) | val_ADE=0.8166 nm | lr=1.25e-04
+19:34:27 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.4387 (inc=0.4107, pos=0.0933) | val_ADE=0.7786 nm | lr=1.25e-04
+19:34:27 [INFO] ch3_training — [EarlyStop] C5_global 连续 15 个 epoch 无改善，在 epoch 16 停止（最优 epoch=1）
+19:34:28 [INFO] ch3_training — [Train] C5_global 完成 | 最优 val_ADE=0.7003 nm @ epoch 1
+19:35:08 [INFO] ch3_training — 
+════════════════════════════════════════════════════════════
+[Train] C6_global | n_train=1303 | d_h=128 | batch=64 | epochs=55 | early_stop=15
+════════════════════════════════════════════════════════════
+19:36:23 [INFO] ch3_training — [Sanity] C6_global 随机初始化模型 ADE = 0.6340 nm
+19:37:40 [INFO] ch3_training —   Epoch   1/55 | TF=1.00 | loss=0.6382 (inc=0.6070, pos=0.1040) | val_ADE=0.3093 nm | lr=5.00e-04
+19:38:01 [INFO] ch3_training —   Epoch   2/55 | TF=0.95 | loss=0.4469 (inc=0.4286, pos=0.0608) | val_ADE=0.3141 nm | lr=5.00e-04
+19:38:21 [INFO] ch3_training —   Epoch   3/55 | TF=0.90 | loss=0.4300 (inc=0.4124, pos=0.0588) | val_ADE=0.2675 nm | lr=5.00e-04
+19:38:43 [INFO] ch3_training —   Epoch   4/55 | TF=0.85 | loss=0.4380 (inc=0.4198, pos=0.0609) | val_ADE=0.2610 nm | lr=5.00e-04
+19:39:04 [INFO] ch3_training —   Epoch   5/55 | TF=0.80 | loss=0.4513 (inc=0.4318, pos=0.0648) | val_ADE=0.2382 nm | lr=5.00e-04
+19:39:20 [INFO] ch3_training —   Epoch   6/55 | TF=0.75 | loss=0.4656 (inc=0.4454, pos=0.0674) | val_ADE=0.2334 nm | lr=5.00e-04
+19:39:38 [INFO] ch3_training —   Epoch   7/55 | TF=0.70 | loss=0.4828 (inc=0.4610, pos=0.0727) | val_ADE=0.2213 nm | lr=5.00e-04
+19:39:55 [INFO] ch3_training —   Epoch   8/55 | TF=0.65 | loss=0.5030 (inc=0.4798, pos=0.0773) | val_ADE=0.2138 nm | lr=5.00e-04
+19:40:12 [INFO] ch3_training —   Epoch   9/55 | TF=0.60 | loss=0.5299 (inc=0.5038, pos=0.0868) | val_ADE=0.2279 nm | lr=5.00e-04
+19:40:30 [INFO] ch3_training —   Epoch  10/55 | TF=0.55 | loss=0.5555 (inc=0.5268, pos=0.0956) | val_ADE=0.2209 nm | lr=5.00e-04
+19:40:51 [INFO] ch3_training —   Epoch  11/55 | TF=0.50 | loss=0.5757 (inc=0.5451, pos=0.1021) | val_ADE=0.2095 nm | lr=5.00e-04
+19:41:11 [INFO] ch3_training —   Epoch  12/55 | TF=0.49 | loss=0.5884 (inc=0.5563, pos=0.1070) | val_ADE=0.2075 nm | lr=5.00e-04
+19:41:32 [INFO] ch3_training —   Epoch  13/55 | TF=0.47 | loss=0.5939 (inc=0.5606, pos=0.1111) | val_ADE=0.2224 nm | lr=5.00e-04
+19:41:52 [INFO] ch3_training —   Epoch  14/55 | TF=0.46 | loss=0.5906 (inc=0.5580, pos=0.1087) | val_ADE=0.2104 nm | lr=5.00e-04
+19:42:13 [INFO] ch3_training —   Epoch  15/55 | TF=0.45 | loss=0.5971 (inc=0.5635, pos=0.1122) | val_ADE=0.2257 nm | lr=5.00e-04
+19:42:33 [INFO] ch3_training —   Epoch  16/55 | TF=0.44 | loss=0.6083 (inc=0.5735, pos=0.1159) | val_ADE=0.2298 nm | lr=5.00e-04
+19:42:53 [INFO] ch3_training —   Epoch  17/55 | TF=0.42 | loss=0.6131 (inc=0.5772, pos=0.1199) | val_ADE=0.2128 nm | lr=5.00e-04
+19:43:14 [INFO] ch3_training —   Epoch  18/55 | TF=0.41 | loss=0.6046 (inc=0.5701, pos=0.1149) | val_ADE=0.2116 nm | lr=2.50e-04
+19:43:34 [INFO] ch3_training —   Epoch  19/55 | TF=0.40 | loss=0.6134 (inc=0.5780, pos=0.1181) | val_ADE=0.2147 nm | lr=2.50e-04
+19:43:54 [INFO] ch3_training —   Epoch  20/55 | TF=0.39 | loss=0.6248 (inc=0.5875, pos=0.1242) | val_ADE=0.2135 nm | lr=2.50e-04
+19:44:12 [INFO] ch3_training —   Epoch  21/55 | TF=0.38 | loss=0.6223 (inc=0.5854, pos=0.1230) | val_ADE=0.2134 nm | lr=2.50e-04
+19:44:28 [INFO] ch3_training —   Epoch  22/55 | TF=0.36 | loss=0.6316 (inc=0.5936, pos=0.1267) | val_ADE=0.2197 nm | lr=2.50e-04
+19:44:43 [INFO] ch3_training —   Epoch  23/55 | TF=0.35 | loss=0.6409 (inc=0.6021, pos=0.1293) | val_ADE=0.2128 nm | lr=1.25e-04
+19:44:59 [INFO] ch3_training —   Epoch  24/55 | TF=0.34 | loss=0.6402 (inc=0.6014, pos=0.1292) | val_ADE=0.2164 nm | lr=1.25e-04
+19:45:15 [INFO] ch3_training —   Epoch  25/55 | TF=0.32 | loss=0.6525 (inc=0.6113, pos=0.1372) | val_ADE=0.2156 nm | lr=1.25e-04
+19:45:31 [INFO] ch3_training —   Epoch  26/55 | TF=0.31 | loss=0.6590 (inc=0.6177, pos=0.1377) | val_ADE=0.2208 nm | lr=1.25e-04
+19:45:47 [INFO] ch3_training —   Epoch  27/55 | TF=0.30 | loss=0.6808 (inc=0.6368, pos=0.1468) | val_ADE=0.2147 nm | lr=1.25e-04
+19:45:47 [INFO] ch3_training — [EarlyStop] C6_global 连续 15 个 epoch 无改善，在 epoch 27 停止（最优 epoch=12）
+19:45:47 [INFO] ch3_training — [Train] C6_global 完成 | 最优 val_ADE=0.2075 nm @ epoch 12
+19:46:27 [INFO] ch3_training — [步骤 17] 训练完成，汇总保存至 /Volumes/毕设实验/test3/files/outputs/models/training_summary.json
+19:46:27 [INFO] ch3_training — 
+[第三章] 所有模型训练完成。
+19:46:27 [INFO] run_pipeline — 
+[第三章完成] 耗时 18646.4s | 训练模型数=17
+19:46:27 [INFO] run_pipeline — 
+════════════════════════════════════════════════════════════
+19:46:27 [INFO] run_pipeline —   第四章：评估与验证（步骤 18–19）
+19:46:27 [INFO] run_pipeline — ════════════════════════════════════════════════════════════
+19:46:27 [INFO] ch4_evaluation — 
+════════════════════════════════════════════════════════════
+19:46:27 [INFO] ch4_evaluation — [第四章] 评估与验证流程开始
+19:46:27 [INFO] ch4_evaluation — ════════════════════════════════════════════════════════════
+19:46:27 [INFO] ch4_evaluation — 
+[§45] 预处理阶段健全性验证
+19:46:27 [INFO] ch4_evaluation — [§45.1] 插值比例 = 0.0203 (优良)
+19:46:27 [INFO] ch4_evaluation — [§45.2] 单位圆误差 = 2.86e-08 (通过)
+19:46:27 [INFO] ch4_evaluation — [§45.3] 残留静止点（SOG<0.5m/s）比例 = 0.0368
+19:46:27 [INFO] ch4_evaluation — [§45.4] MMSI 碰撞比例 = 0.0000 (通过)
+19:46:27 [INFO] ch4_evaluation — [§45.5] interp_flag 格式检查 = 通过（唯一值: {np.int64(0), np.int64(1)}，含NaN: False）
+19:46:27 [INFO] ch4_evaluation — [§45.6] 最短轨迹段 = 20 pts | 少于 20pts 的段 = 0
+19:46:27 [INFO] ch4_evaluation — 
+[§46] 聚类阶段健全性验证
+19:46:27 [INFO] ch4_evaluation — [§46.1] 粗聚类噪声比例 = 0.1919 (通过)
+19:46:27 [INFO] ch4_evaluation — [§46.2] C0 细聚类噪声=0.0845(通过) | 子簇数=1(超限!)
+19:46:27 [INFO] ch4_evaluation — [§46.2] C1 细聚类噪声=0.0588(通过) | 子簇数=2(通过)
+19:46:27 [INFO] ch4_evaluation — [§46.2] C2 细聚类噪声=0.0077(超限!) | 子簇数=1(超限!)
+19:46:27 [INFO] ch4_evaluation — [§46.2] C3 细聚类噪声=0.1212(通过) | 子簇数=3(通过)
+19:46:27 [INFO] ch4_evaluation — [§46.2] C4 细聚类噪声=0.0019(超限!) | 子簇数=2(通过)
+19:46:27 [INFO] ch4_evaluation — [§46.2] C5 细聚类噪声=0.0700(通过) | 子簇数=2(通过)
+19:46:27 [INFO] ch4_evaluation — [§46.2] C6 细聚类噪声=0.0038(超限!) | 子簇数=1(超限!)
+19:46:27 [INFO] ch4_evaluation — [§46.2] 全局细粒度子簇总数 = 12（目标 10–40，通过）
+19:46:27 [INFO] ch4_evaluation — [§46.4-N11] C0 traj_order 一致性: 通过
+19:46:27 [INFO] ch4_evaluation — [§46.4-N11] C1 traj_order 一致性: 通过
+19:46:27 [INFO] ch4_evaluation — [§46.4-N11] C2 traj_order 一致性: 通过
+19:46:27 [INFO] ch4_evaluation — [§46.4-N11] C3 traj_order 一致性: 通过
+19:46:27 [INFO] ch4_evaluation — [§46.4-N11] C4 traj_order 一致性: 通过
+19:46:27 [INFO] ch4_evaluation — [§46.4-N11] C5 traj_order 一致性: 通过
+19:46:27 [INFO] ch4_evaluation — [§46.4-N11] C6 traj_order 一致性: 通过
+19:46:27 [INFO] ch4_evaluation — 
+[§44.1] CV 基线评估
+19:48:03 [INFO] ch4_evaluation — [CV 基线] ADE=0.5783 nm | FDE=1.1375 nm | N_windows=371987
+19:48:03 [INFO] ch4_evaluation — 
+[§44.2] NN History 基线 — 已跳过（config.RUN_NN_HISTORY_BASELINE=False 或命令行 --skip-nn-baseline）
+19:48:03 [INFO] ch4_evaluation — 
+[§44.3] 全局混合 GRU 基线评估
+19:48:03 [INFO] ch4_evaluation —   加载 global_baseline（d_h=128，最优 val_ADE=0.2262 nm @ epoch 53）
+19:57:09 [WARNING] ch4_evaluation — [ADE/FDE] 全局基线 误差含 1770/3719870 个非有限值 (比例=0.000476)，使用 nanmean 聚合
+19:57:09 [INFO] ch4_evaluation — [全局基线] ADE=0.2629 nm | FDE=0.5623 nm
+19:57:10 [INFO] ch4_evaluation — 
+[§44.0] 推断路由统计（SSPD 前缀，无模型前向）
+20:01:14 [INFO] ch4_evaluation —   测试集窗口数=371955, cv_fallback 比例=0.1710
+20:02:38 [INFO] ch4_evaluation —   验证集窗口数=168570, cv_fallback 比例=0.1562, 首窗口 model_key 与 val_cluster_assignments 一致率=1.0000 (3534/3534)
+20:02:38 [INFO] ch4_evaluation — 
+[§44] 分簇专家 GRU 模型测试集评估
+20:02:38 [INFO] ch4_evaluation —   加载 global_baseline（d_h=128，最优 val_ADE=0.2262 nm @ epoch 53）
+20:02:38 [INFO] ch4_evaluation —   加载 C4_F0（d_h=128，最优 val_ADE=0.4491 nm @ epoch 26）
+20:02:38 [INFO] ch4_evaluation —   加载 C3_F0（d_h=128，最优 val_ADE=0.4618 nm @ epoch 17）
+20:02:38 [INFO] ch4_evaluation —   加载 C2_F0（d_h=128，最优 val_ADE=1.0163 nm @ epoch 4）
+20:02:38 [INFO] ch4_evaluation —   加载 C5_F0（d_h=128，最优 val_ADE=0.8529 nm @ epoch 1）
+20:02:38 [INFO] ch4_evaluation —   加载 C0_F0（d_h=128，最优 val_ADE=0.5316 nm @ epoch 5）
+20:02:38 [INFO] ch4_evaluation —   加载 C6_F0（d_h=128，最优 val_ADE=0.2134 nm @ epoch 21）
+20:02:39 [INFO] ch4_evaluation —   加载 C1_F0（d_h=128，最优 val_ADE=0.2103 nm @ epoch 49）
+20:02:39 [INFO] ch4_evaluation —   加载 C1_global（d_h=128，最优 val_ADE=0.2329 nm @ epoch 25）
+20:02:40 [INFO] ch4_evaluation —   加载 C4_F1（d_h=128，最优 val_ADE=0.6971 nm @ epoch 6）
+20:02:40 [INFO] ch4_evaluation —   加载 C5_F1（d_h=128，最优 val_ADE=0.5330 nm @ epoch 1）
+20:20:17 [INFO] ch4_evaluation — [专家模型·全局回退] ADE=0.6427 nm | FDE=1.3215 nm | 以全局 GRU 替代原 CV 回退的窗口数=63613
+20:20:17 [INFO] ch4_evaluation — [专家模型] ADE=0.6870 nm | FDE=1.3940 nm | N_windows=371955
+20:20:17 [INFO] ch4_evaluation — [专家模型] 总体非有限比例=0.000000
+20:20:17 [INFO] ch4_evaluation —   C0_F0: ADE=0.9845 nm
+20:20:17 [INFO] ch4_evaluation —   C1_F0: ADE=0.4830 nm
+20:20:17 [INFO] ch4_evaluation —   C1_global: ADE=0.4982 nm
+20:20:17 [INFO] ch4_evaluation —   C2_F0: ADE=1.1156 nm
+20:20:17 [INFO] ch4_evaluation —   C3_F0: ADE=0.5120 nm
+20:20:17 [INFO] ch4_evaluation —   C4_F0: ADE=0.4025 nm
+20:20:17 [INFO] ch4_evaluation —   C4_F1: ADE=0.5493 nm
+20:20:17 [INFO] ch4_evaluation —   C5_F0: ADE=0.7484 nm
+20:20:17 [INFO] ch4_evaluation —   C5_F1: ADE=0.7018 nm
+20:20:17 [INFO] ch4_evaluation —   C6_F0: ADE=0.3266 nm
+20:20:17 [INFO] ch4_evaluation — 
+[§47] 模型训练阶段健全性验证
+20:20:17 [INFO] ch4_evaluation — [§47.3a] 分簇专家 GRU ADE / CV ADE = 1.1881 (未通过（优先排查聚类与推断路由）)
+20:20:17 [ERROR] ch4_evaluation —   分簇专家混合未超越 CV。若全局混合 GRU 已优于 CV，则问题多在：
+  1. 滑动窗口路由与训练簇标签不一致
+  2. 细簇样本过少或专家欠拟合
+  3. cv_fallback / 模型缺失降级比例过高
+  若全局 GRU 亦未优于 CV，再排查归一化、UTM 增量与反投影链路。
+20:20:17 [INFO] ch4_evaluation — [§47.3b] 全局混合 GRU ADE / CV ADE = 0.4547 (通过)
+20:20:17 [INFO] ch4_evaluation —   [优秀] 全局 GRU/CV < 0.7
+20:20:17 [INFO] ch4_evaluation — [§47.1] global_baseline: 训练曲线正常（late=0.2277 ≤ mid=0.2348）
+20:20:17 [INFO] ch4_evaluation — [§47.1] C0_F0: 训练曲线正常（late=0.5555 ≤ mid=0.5582）
+20:20:17 [INFO] ch4_evaluation — [§47.1] C1_F0: 训练曲线正常（late=0.2116 ≤ mid=0.2146）
+20:20:17 [WARNING] ch4_evaluation — [§47.1] C2_F0: 后期 ADE (1.1885) > 中期 ADE (1.1737)，可能存在过拟合
+20:20:17 [INFO] ch4_evaluation — [§47.1] C3_F0: 训练曲线正常（late=0.4757 ≤ mid=0.4825）
+20:20:17 [INFO] ch4_evaluation — [§47.1] C4_F0: 训练曲线正常（late=0.4569 ≤ mid=0.4666）
+20:20:17 [WARNING] ch4_evaluation — [§47.1] C4_F1: 后期 ADE (0.7243) > 中期 ADE (0.7193)，可能存在过拟合
+20:20:17 [INFO] ch4_evaluation — [§47.1] C5_F0: 训练曲线正常（late=0.9805 ≤ mid=1.0292）
+20:20:17 [WARNING] ch4_evaluation — [§47.1] C5_F1: 后期 ADE (0.6031) > 中期 ADE (0.5895)，可能存在过拟合
+20:20:17 [WARNING] ch4_evaluation — [§47.1] C6_F0: 后期 ADE (0.2261) > 中期 ADE (0.2252)，可能存在过拟合
+20:20:17 [WARNING] ch4_evaluation — [§47.1] C0_global: 后期 ADE (0.4990) > 中期 ADE (0.4837)，可能存在过拟合
+20:20:17 [INFO] ch4_evaluation — [§47.1] C1_global: 训练曲线正常（late=0.2357 ≤ mid=0.2438）
+20:20:17 [INFO] ch4_evaluation — [§47.1] C2_global: 训练曲线正常（late=1.1908 ≤ mid=1.1960）
+20:20:17 [INFO] ch4_evaluation — [§47.1] C3_global: 训练曲线正常（late=0.4162 ≤ mid=0.4237）
+20:20:17 [INFO] ch4_evaluation — [§47.1] C4_global: 训练曲线正常（late=0.4883 ≤ mid=0.5162）
+20:20:17 [INFO] ch4_evaluation — [§47.1] C5_global: 训练曲线正常（late=0.7862 ≤ mid=0.8420）
+20:20:17 [INFO] ch4_evaluation — [§47.1] C6_global: 训练曲线正常（late=0.2167 ≤ mid=0.2193）
+20:20:17 [INFO] ch4_evaluation — 
+────────────────────────────────────────────────────────────
+20:20:17 [INFO] ch4_evaluation — [性能汇总] 所有方法对比
+20:20:17 [INFO] ch4_evaluation —   CV 基线        ADE=0.5783 nm  FDE=1.1375 nm
+20:20:17 [INFO] ch4_evaluation —   NN History     (已跳过)
+20:20:17 [INFO] ch4_evaluation —   全局混合 GRU   ADE=0.2629 nm  FDE=0.5623 nm
+20:20:17 [INFO] ch4_evaluation —   分簇专家 GRU   ADE=0.6870 nm  FDE=1.3940 nm
+20:20:17 [INFO] ch4_evaluation —   专家+全局回退   ADE=0.6427 nm  FDE=1.3215 nm （原 CV 回退窗口改走全局 GRU）
+20:20:17 [INFO] ch4_evaluation — 
+  分簇专家/ CV  = 1.1881（< 1.0 为合格，< 0.7 为优秀）
+20:20:17 [INFO] ch4_evaluation —   全局 GRU / CV  = 0.4547 （单模型链路验收）
+20:20:17 [INFO] ch4_evaluation —   聚类贡献量化（全局混合 - 分簇专家）= -0.4241 nm
+20:20:17 [INFO] ch4_evaluation — 
+[步骤 19] 后处理聚类验证（§48）
+20:21:52 [INFO] ch4_evaluation —   加载 C2_F0（d_h=128，最优 val_ADE=1.0163 nm @ epoch 4）
+20:21:52 [INFO] ch4_evaluation —   加载 C4_F0（d_h=128，最优 val_ADE=0.4491 nm @ epoch 26）
+20:21:52 [INFO] ch4_evaluation —   加载 C0_F0（d_h=128，最优 val_ADE=0.5316 nm @ epoch 5）
+20:21:52 [INFO] ch4_evaluation —   加载 C5_F0（d_h=128，最优 val_ADE=0.8529 nm @ epoch 1）
+20:21:52 [INFO] ch4_evaluation —   加载 C5_F1（d_h=128，最优 val_ADE=0.5330 nm @ epoch 1）
+20:21:52 [INFO] ch4_evaluation —   加载 C3_F0（d_h=128，最优 val_ADE=0.4618 nm @ epoch 17）
+20:21:52 [INFO] ch4_evaluation —   加载 C4_F1（d_h=128，最优 val_ADE=0.6971 nm @ epoch 6）
+20:21:53 [INFO] ch4_evaluation — [§48] 后处理聚类验证 | N=138 | 高置信=33.33% | 低置信=60.87% | mean r_valid=0.3920289855072464
+20:21:53 [INFO] ch4_evaluation — 
+[第四章] 评估结果保存至 /Volumes/毕设实验/test3/files/outputs/evaluation/evaluation_results.json
+20:21:53 [INFO] ch4_evaluation — [第四章] 评估摘要保存至 /Volumes/毕设实验/test3/files/outputs/evaluation/evaluation_summary.json
+20:21:53 [INFO] run_pipeline — 
+[第四章完成] 耗时 2126.1s
+20:21:53 [INFO] run_pipeline — 
+══════════════════════════════════════════════════════════════════════
+20:21:53 [INFO] run_pipeline —   管线执行完毕
+20:21:53 [INFO] run_pipeline —   总耗时: 355.2 分钟
+20:21:53 [INFO] run_pipeline —   CV ADE    = 0.5783 nm
+20:21:53 [INFO] run_pipeline —   GRU ADE   = 0.6870 nm
+20:21:53 [INFO] run_pipeline —   GRU/CV 比 = 1.1881
+20:21:53 [INFO] run_pipeline — ══════════════════════════════════════════════════════════════════════
+

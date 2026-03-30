@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+
+# 原始数据集（体积过大，不上传）
+datasets/
+
+# 根目录审查、方案与报告类 Markdown（按需求不上传）
+/*.md
+
+# 大型历史归档快照（非当前主线输出；避免仓库体积过大）
+/ARCHIVE_*/
+/archive_*/
+files/outputs/ARCHIVE_*/
