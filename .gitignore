@@ -9,10 +9,20 @@ venv/
 # 原始数据集（体积过大，不上传）
 datasets/
 
-# 根目录审查、方案与报告类 Markdown（按需求不上传）
-/*.md
+# CSV/ZIP 自动转换的 Parquet 缓存（可重建，等同「预处理过的原始切片缓存」）
+【AIS】Parquet预处理缓存*/
 
-# 大型历史归档快照（非当前主线输出；避免仓库体积过大）
+# 第一代管线运行产物（模型、聚类、评估、日志等；体积大，可本地重建）
+legacy_AIS_pipeline_v1/outputs/
+
+# 第二代新流程工作区若产生 outputs，同样不上传
+AIS_pipeline_v2_新流程工作区/outputs/
+
+# 根目录审查、方案与报告类 Markdown（体积/隐私；如需上传可删下列两行或改为 ! 例外）
+/*.md
+!README.md
+
+# 大型历史归档快照（非当前主线）
 /ARCHIVE_*/
 /archive_*/
-files/outputs/ARCHIVE_*/
+legacy_AIS_pipeline_v1/outputs/ARCHIVE_*/
