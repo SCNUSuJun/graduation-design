@@ -22,7 +22,12 @@ def main() -> int:
     from repos import export_repo
 
     parser = argparse.ArgumentParser(description="Export platform visualization artifacts.")
-    parser.add_argument("--run-root", type=str, default="files/outputs", help="Run root path containing preprocessing/clustering/models/evaluation directories.")
+    parser.add_argument(
+        "--run-root",
+        type=str,
+        default="legacy_AIS_pipeline_v1/files/outputs",
+        help="Run root path (relative to repo root) with preprocessing/clustering/models/evaluation.",
+    )
     parser.add_argument("--max-windows", type=int, default=5000, help="Maximum exported windows. Use <=0 to export all windows.")
     parser.add_argument("--no-overwrite", action="store_true", help="Do not overwrite existing artifacts.")
     args = parser.parse_args()

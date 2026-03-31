@@ -4,8 +4,8 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$SCRIPT_DIR"
-# 若虚拟环境在仓库根 .venv
-ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+# 虚拟环境在仓库根 .venv（本脚本在 legacy_AIS_pipeline_v1/files/）
+ROOT="$(cd "$SCRIPT_DIR/../.." && pwd)"
 if [[ -f "$ROOT/.venv/bin/activate" ]]; then
   # shellcheck source=/dev/null
   source "$ROOT/.venv/bin/activate"

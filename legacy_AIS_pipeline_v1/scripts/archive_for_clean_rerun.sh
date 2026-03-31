@@ -5,7 +5,7 @@
 #
 # 始终保留在项目内、一般不需要重做：
 #   - datasets/                    原始 AIS 数据（zip/parquet 等）
-#   - files/outputs/preprocessing/ 已划分 train/val/test 的 parquet（可用 --skip-preprocess 跳过第一章）
+#   - legacy_AIS_pipeline_v1/files/outputs/preprocessing/  train/val/test parquet（可 --skip-preprocess）
 #
 # 用法：在仓库根目录执行
 #   bash legacy_AIS_pipeline_v1/scripts/archive_for_clean_rerun.sh
@@ -14,7 +14,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 cd "$ROOT"
-PIPELINE="files"
+PIPELINE="legacy_AIS_pipeline_v1/files"
 
 ARCHIVE="archive_$(date +%Y%m%d)"
 if [[ -e "$ARCHIVE" ]]; then
@@ -39,13 +39,13 @@ AIS 管线归档说明（本目录由 legacy_AIS_pipeline_v1/scripts/archive_for
   datasets/
     原始数据；只要不改数据源，不必重下、不重跑第一章也可（若已有预处理结果）。
 
-  files/outputs/preprocessing/
+  legacy_AIS_pipeline_v1/files/outputs/preprocessing/
     预处理产物：train_df.parquet / val_df.parquet / test_df.parquet 等。
     若保留此目录，可用：
-      cd files && python -u run_pipeline.py --mode full --skip-preprocess
+      cd legacy_AIS_pipeline_v1/files && python -u run_pipeline.py --mode full --skip-preprocess
     跳过第一章，直接进入聚类。
 
-  files/*.py、config、平台代码
+  legacy_AIS_pipeline_v1/files/*.py、config、平台代码
     源码与配置，未移动。
 
 
@@ -56,7 +56,7 @@ AIS 管线归档说明（本目录由 legacy_AIS_pipeline_v1/scripts/archive_for
   - clustering/     聚类元数据、medoid、SSPD、val_cluster_assignments 等（chapter2）
   - models/         权重 .pt、scaler、training_log、training_summary（chapter3）
   - evaluation/     evaluation_results.json、evaluation_summary.json（chapter4）
-  - logs/           历史 full_terminal_*.log 等（新跑会在 files/outputs/logs 下再生成）
+  - logs/           历史 full_terminal_*.log 等（新跑会在 legacy_AIS_pipeline_v1/files/outputs/logs 下再生成）
 
 
 三、本归档包内：archive_docs_terminal_only/
@@ -65,15 +65,15 @@ AIS 管线归档说明（本目录由 legacy_AIS_pipeline_v1/scripts/archive_for
 
   - outputs/                项目根下旧 outputs/（若存在）
   - 终端运行情况1.txt       终端导出记录
-  - files_outputs_other/    原 files/outputs 下除 preprocessing 与上列四类目录外的条目
+  - files_outputs_other/    原 legacy_AIS_pipeline_v1/files/outputs 下除 preprocessing 与上列四类目录外的条目
 
 
 四、重跑建议
 ----------------------------------------
-  1) 确认 files/outputs/preprocessing/ 仍完整后再归档。
+  1) 确认 legacy_AIS_pipeline_v1/files/outputs/preprocessing/ 仍完整后再归档。
   2) 归档后执行：
-       cd files && python -u run_pipeline.py --mode full --skip-preprocess
-     将重做聚类、训练、评估；全终端日志默认写入 files/outputs/logs/full_terminal_*.log
+       cd legacy_AIS_pipeline_v1/files && python -u run_pipeline.py --mode full --skip-preprocess
+     将重做聚类、训练、评估；全终端日志默认写入 legacy_AIS_pipeline_v1/files/outputs/logs/full_terminal_*.log
 ================================================================================
 EOF
 echo "[archive] 已写入说明: $README"

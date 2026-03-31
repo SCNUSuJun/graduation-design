@@ -20,12 +20,13 @@ from typing import List, Tuple
 # ──────────────────────────────────────────────
 # 路径配置
 # ──────────────────────────────────────────────
-ROOT_DIR      = Path(__file__).resolve().parent          # 代码目录 files/
-PROJECT_ROOT  = ROOT_DIR.parent                          # 仓库根（与 datasets 同级）
+ROOT_DIR      = Path(__file__).resolve().parent          # 代码目录 legacy_AIS_pipeline_v1/files/
+LEGACY_BUNDLE_ROOT = ROOT_DIR.parent                     # legacy_AIS_pipeline_v1/（文档+缓存+本代码包）
+PROJECT_ROOT  = LEGACY_BUNDLE_ROOT.parent                # 仓库根（与 datasets 同级）
 DATA_DIR      = PROJECT_ROOT / "datasets"                # 原始数据目录（支持 Parquet / CSV / ZIP）
-# CSV/ZIP 首次转换的 Parquet 缓存：放在仓库根、长名称便于一眼识别（勿与 datasets 内原始文件混淆）
+# CSV/ZIP 首次转换的 Parquet 缓存：与代码同置于 legacy_AIS_pipeline_v1/ 下，长名称便于识别
 PARQUET_CACHE_DIR = (
-    PROJECT_ROOT
+    LEGACY_BUNDLE_ROOT
     / "【AIS】Parquet预处理缓存_ZIP与CSV自动转换_可删但重跑耗时长"
 )
 OUTPUT_DIR    = ROOT_DIR / "outputs"                   # 中间产物与最终输出
